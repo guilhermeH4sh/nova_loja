@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | Signature Wool Overcoat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Geist:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1c1b1b",
+                    "secondary-fixed": "#ffdbcc",
+                    "outline": "#747878",
+                    "on-secondary-fixed": "#351000",
+                    "on-secondary-container": "#572000",
+                    "surface-container-low": "#f4f3f3",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "on-primary-container": "#858383",
+                    "secondary-container": "#fe6b00",
+                    "on-background": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "surface": "#faf9f9",
+                    "secondary-fixed-dim": "#ffb693",
+                    "on-surface-variant": "#444748",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary": "#000000",
+                    "on-surface": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#a04100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e3e2e2",
+                    "surface-container": "#eeeeed",
+                    "on-tertiary-container": "#838484",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "background": "#faf9f9",
+                    "surface-bright": "#faf9f9",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "outline-variant": "#c4c7c7",
+                    "surface-variant": "#e3e2e2",
+                    "inverse-surface": "#2f3131",
+                    "inverse-primary": "#c9c6c5",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "primary": "#000000",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-primary-fixed-variant": "#474646",
+                    "inverse-on-surface": "#f1f0f0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "stack-xl": "80px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "base": "4px",
+                    "margin-mobile": "20px",
+                    "stack-lg": "48px",
+                    "container-max": "1440px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Geist"],
+                    "headline-lg": ["Geist"],
+                    "display-xl": ["Geist"],
+                    "body-md": ["Inter"],
+                    "button": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-xl": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { -webkit-font-smoothing: antialiased; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto bg-surface dark:bg-primary-container transition-all duration-200 ease-in-out">
+<div class="flex items-center gap-12">
+<a class="font-headline-md text-headline-md font-bold tracking-tighter text-primary dark:text-on-primary" href="#">NOVA</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">New In</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-on-primary border-b-2 border-primary dark:border-on-primary pb-1 hover:opacity-60 transition-opacity duration-300" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Sustainability</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-primary dark:text-on-primary hover:opacity-60 transition-opacity duration-300">search</button>
+<button class="material-symbols-outlined text-primary dark:text-on-primary hover:opacity-60 transition-opacity duration-300">account_circle</button>
+<button class="material-symbols-outlined text-primary dark:text-on-primary hover:opacity-60 transition-opacity duration-300">shopping_bag</button>
+</div>
+</header>
+<main class="pt-24 max-w-container-max mx-auto px-margin-desktop">
+<!-- Breadcrumb -->
+<nav class="mb-stack-md flex items-center gap-2 text-on-surface-variant opacity-60 font-label-caps text-[10px]">
+<a href="#">HOME</a>
+<span>/</span>
+<a href="#">COLLECTIONS</a>
+<span>/</span>
+<a href="#">OUTERWEAR</a>
+<span>/</span>
+<span class="text-on-surface opacity-100">SIGNATURE WOOL OVERCOAT</span>
+</nav>
+<div class="grid grid-cols-12 gap-gutter items-start">
+<!-- Product Gallery (Left) -->
+<div class="col-span-7 grid grid-cols-1 gap-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img class="w-full h-full object-cover" data-alt="A high-fashion editorial studio shot of a person wearing a long, charcoal grey Signature Wool Overcoat. The lighting is soft and cinematic, casting gentle shadows against a minimalist light grey background. The coat features a sharp collar and heavy, premium wool texture. The overall aesthetic is clean, luxury fashion with a focus on silhouette and material quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCkhk_wLS2Nf5tp_kavqEPTQNu60KkF1qopg60pCcDCp04g6Z97993YBldE0HRO8qOC3xhg1bOQY9pgvCwoSXguNp3OzI2Mr6CtevIQ355ejQlAs4ukNGqvc5-MwR7YTecec22E14mxjCnG_q659uG_f5YZJN_VZgXLt_wWI3Gng_hD4PdNo-yLOXT5m3YcadzB8QbBpKaDyiWJZa8x3EAtWKbP8PFaOgCv7LeABZh3c8pM0t_zgje"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Close-up detail shot of a heavy charcoal grey wool coat's lapel and shoulder. The texture of the premium virgin wool is highly visible, showing a subtle weave pattern. The lighting is directional to emphasize the depth and quality of the textile. Pure minimalist composition following the premium editorial brand identity of NOVA." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm97EqHM5fIUsL8gMCOL3PL9enm_al3rHeiP8DtBln0rFOcw-K5arSaITeDq3dcQa3Wv1kNZtjsZ5zvCyUS-2tKT7-VYsQWmbyymp4DMsetyCnCd3QqsEpoBZgM4-UZ7pwLIEKqIKCzHwWtF8VEH-syIbSbe-Sj9DwDaiUSl2p2ZpL4aajI-Nwiz79x5LaTYPCG4A3NYrKLkvFLhWAJ3rjRfP217w_dQC_4mDGpNTtysBobFP1p0_s"/>
+</div>
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Rear view of a minimalist charcoal wool overcoat hanging in an architectural white space with clean lines. The coat's structural drape is emphasized, highlighting the master tailoring and clean seams. High-key lighting creates a bright, airy, and sophisticated atmosphere consistent with luxury fashion branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF90HoGUUlA1hsw3sIrq2CBY7xuMT33PXSO_VokvG4FIPfLnGFeEZ2Gem45KN1HkVpEHBGsX8XXpS1eShL1I69UWeuLEUCGd7ftNOV-tYE8TMzv5Rhs8s1Sv_wcJsiMZfOA8VimOEPOpYgVfC0sepHBNX4JlBBsoFDDFVz9QZ4t-zjtOJlKXfpNADkvt-YsLl5LB3Qp6ZoFZ0Cs1dVT6xJD9t2W-Pxwh5oPAICyYtdj4UZYAjujlhd"/>
+</div>
+</div>
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img class="w-full h-full object-cover" data-alt="A lifestyle editorial image of a model walking through a modern concrete urban environment wearing the Signature Wool Overcoat. The scene is bathed in cool daylight, reflecting the calm authority of the brand. The coat flows naturally with the movement, illustrating its functional elegance and premium construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAowCo3G56naphEIx8EuL88VjQoQgPW94jXCwybfe_7d8_dggMcKxgzZxmUqWjGR4y_dFjn92tLC6kag1VkWaGI3IMUJLCUKeWQvEbBHTru1a9oMsDMQgMam4GAn-ymbgVzxvhkCkHlg6yfFqSrRpV96BLDcfSIcNVakrAUbanHT0kjg2lPmad8CGlWHlUNH1kIOd4VPKG5ScgiwSeqaEjGla8qJ7YMa8EDbFlyaMc7yS50QMWg4lqP"/>
+</div>
+</div>
+<!-- Product Panel (Right - Sticky) -->
+<div class="col-span-5 sticky top-24 pl-stack-md">
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-2">LIMITED EDITION | FW24</p>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-2">Signature Wool Overcoat</h1>
+<p class="font-headline-md text-headline-md text-primary mb-8">$850</p>
+<!-- Color Selection -->
+<div class="mb-stack-md">
+<span class="font-label-caps text-label-caps block mb-3">COLOR: CHARCOAL GREY</span>
+<div class="flex gap-3">
+<button class="w-10 h-10 rounded-full bg-[#2F3131] ring-2 ring-offset-2 ring-primary"></button>
+<button class="w-10 h-10 rounded-full bg-[#0B0B0B] ring-1 ring-outline-variant"></button>
+<button class="w-10 h-10 rounded-full bg-[#454747] ring-1 ring-outline-variant"></button>
+</div>
+</div>
+<!-- Size Selection -->
+<div class="mb-stack-lg">
+<div class="flex justify-between items-center mb-3">
+<span class="font-label-caps text-label-caps">SIZE</span>
+<a class="text-[11px] underline hover:opacity-60 transition-opacity" href="#">SIZE GUIDE</a>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="py-3 border border-outline-variant rounded-lg font-button hover:border-primary transition-colors">XS</button>
+<button class="py-3 border border-primary bg-primary text-white rounded-lg font-button">S</button>
+<button class="py-3 border border-outline-variant rounded-lg font-button hover:border-primary transition-colors">M</button>
+<button class="py-3 border border-outline-variant rounded-lg font-button hover:border-primary transition-colors">L</button>
+<button class="py-3 border border-outline-variant rounded-lg font-button hover:border-primary transition-colors">XL</button>
+<button class="py-3 border border-outline-variant rounded-lg font-button hover:border-primary opacity-30 cursor-not-allowed">XXL</button>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full py-5 bg-secondary-container text-white font-button text-[16px] rounded-xl hover:opacity-90 transition-all active:scale-[0.98] mb-stack-md">
+                    ADD TO BAG
+                </button>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant font-label-caps text-[11px] opacity-70">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+                    COMPLIMENTARY EXPRESS SHIPPING ON ALL ORDERS
+                </div>
+<!-- Accordions -->
+<div class="mt-stack-xl border-t border-surface-container-high">
+<div class="accordion-item border-b border-surface-container-high py-4">
+<button class="flex justify-between items-center w-full group" onclick="toggleAccordion('materials')">
+<span class="font-label-caps text-label-caps">MATERIALS &amp; CARE</span>
+<span class="material-symbols-outlined transition-transform duration-300" id="materials-icon">expand_more</span>
+</button>
+<div class="hidden pt-4 pb-2 text-on-surface-variant leading-relaxed" id="materials-content">
+                            Crafted from 100% Australian Virgin Wool (800gsm) for maximum warmth and durability. Lined with premium recycled cupro for a silk-like feel against the skin. Dry clean only.
+                        </div>
+</div>
+<div class="accordion-item border-b border-surface-container-high py-4">
+<button class="flex justify-between items-center w-full group" onclick="toggleAccordion('fit')">
+<span class="font-label-caps text-label-caps">FIT &amp; SIZING</span>
+<span class="material-symbols-outlined transition-transform duration-300" id="fit-icon">expand_more</span>
+</button>
+<div class="hidden pt-4 pb-2 text-on-surface-variant leading-relaxed" id="fit-content">
+                            Relaxed, editorial fit designed for layering. We recommend taking your true size for the intended silhouette. Our model is 6'2" and wearing a size Medium.
+                        </div>
+</div>
+<div class="accordion-item border-b border-surface-container-high py-4">
+<button class="flex justify-between items-center w-full group" onclick="toggleAccordion('sustainability')">
+<span class="font-label-caps text-label-caps">SUSTAINABILITY</span>
+<span class="material-symbols-outlined transition-transform duration-300" id="sustainability-icon">expand_more</span>
+</button>
+<div class="hidden pt-4 pb-2 text-on-surface-variant leading-relaxed" id="sustainability-content">
+                            Produced in a carbon-neutral facility in Portugal. Every coat supports regenerative wool farming practices. Packaging is 100% biodegradable and plastic-free.
+                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Complete the Look -->
+<section class="mt-stack-xl pt-stack-xl border-t border-surface-container-high">
+<h2 class="font-headline-md text-headline-md mb-stack-lg">COMPLETE THE LOOK</h2>
+<div class="grid grid-cols-4 gap-gutter">
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A pair of minimalist black tailored wool trousers shown against a clean white background. The fabric has a crisp crease and heavy drape, matching the premium aesthetic of the NOVA outerwear line. The lighting is neutral and clear to highlight the garment's structure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnW4bwk_6-J8ZZSWPGA6iG88tpg8-q0RKtXtUjvmaK-7NtfH2hHTVXPlIZ1w2L-zxKMDXWji5MlqVH3Db_WQs6lq4iu-ba5dapT3RVQefe4PhDpr-gZwiWc8eDW5fxdchbEeMOlPIhzYEPoUIUNY5D4OmFmX5aFit-iN5FuarA3hS8CaWYuZKx5frI19llwwLK1tDhF2ItmkOjcqV8Sv2VCTEMeqijcljm1yRGrxXzYGlfmfkI9TR9"/>
+</div>
+<h3 class="font-label-caps text-label-caps mb-1">TAILORED WOOL TROUSER</h3>
+<p class="font-body-md text-on-surface-variant">$320</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A premium heavy-weight cashmere turtleneck sweater in off-white. The knit texture is soft and thick, conveying luxury and warmth. The shot is minimalist and editorial, focusing on the quality of the natural fibers and the clean neck silhouette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcQFyucQmiX89bXZvknXzjlYTYbZIqsscYTQMVuFI_MTIOAwevJzusDwwW4Yf9pkRToAJ9g8WeYIC_tzG_D5VeJhGR_tFflfwK2sHx68mxPokc0heQzAufpzPqdVhlUO-c5RA6Hz-plwrrr75EyOlYhRQL_BUyo67neZ0K3TkjQCNEMuN2oKxj8UK-5hY5ocyvDgjFQ-jfpNUn0MXnT2qY34m4KpH-pY_gjg4KhJJtoKAgQ_NrvuZ6"/>
+</div>
+<h3 class="font-label-caps text-label-caps mb-1">CASHMERE TURTLENECK</h3>
+<p class="font-body-md text-on-surface-variant">$450</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Handcrafted black leather chelsea boots with a subtle matte finish and a sleek, architectural silhouette. The lighting emphasizes the smooth leather quality and the sharp construction. Set against a minimalist grey background to maintain brand consistency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9EFBb9GyjxeEFYwghTGJBi2sH1yN8Bm8UsdMFz5LI5GbBM1K6ex6v8WwVHJrg7GuMGH0kmdn-YQm8vX7Yw6dBjodPSVgypZozqpdUsLw8brp6J4yFJ1N6cwSNOdVG1HdC5-FBYYRFu-gF8jZYzYLHAzU9x3MRp6HUOoUzet4ZDTLDt8g6BVbi4TiojuixF_BYKxUpazSD_A1VeTYECIawUZ0ne_D6M0BlIwcsZ4a3PnnxofN0aRhp"/>
+</div>
+<h3 class="font-label-caps text-label-caps mb-1">ARCHITECTURAL CHELSEA BOOT</h3>
+<p class="font-body-md text-on-surface-variant">$580</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A thick, oversized scarf made of charcoal alpaca wool. The texture is incredibly soft and voluminous. The image is a close-up editorial shot focusing on the tactile quality of the wool and the deep grey color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArGdqxDMWbppAwsgf4v-de9pXsuQLtdZ07HKICB_8nPXtKoRgwGF-XCh981JnF0_fS-o6v2Csk8vw2U8mlt3020VI6a1GCikH4raXXNa_OFRHNDHNIRhP7gjfsCDfcVMq02KMk04APy88SHspTdLpeDLzBzgi0orREsnUDD2fRTOwmp5BIZuGaByIKMJV8z8NTfS91WJ82dQb9BYtcAosrZtjvfr-zGtbv0_j26pEW7ZJ6ifk14XQ8"/>
+</div>
+<h3 class="font-label-caps text-label-caps mb-1">ALPACA WOOL SCARF</h3>
+<p class="font-body-md text-on-surface-variant">$220</p>
+</div>
+</div>
+</section>
+<!-- Reviews -->
+<section class="mt-stack-xl pt-stack-xl border-t border-surface-container-high pb-stack-xl">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-md text-headline-md mb-2">REVIEWS</h2>
+<div class="flex items-center gap-4">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-caps text-label-caps opacity-60">4.9 BASED ON 124 REVIEWS</span>
+</div>
+</div>
+<button class="px-8 py-3 border border-primary font-button rounded-lg hover:bg-primary hover:text-white transition-all">WRITE A REVIEW</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="p-stack-md bg-surface-container-low rounded-2xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-label-caps">JULIAN R.</p>
+<p class="text-[12px] text-on-surface-variant opacity-60">OCT 14, 2024</p>
+</div>
+<div class="flex text-secondary-container scale-75 origin-right">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<h4 class="font-button mb-2">Incredible tailoring</h4>
+<p class="text-on-surface-variant leading-relaxed">The weight of this wool is unmatched. It hangs perfectly and feels like a piece that will last decades. The charcoal color is deeper in person, which I love.</p>
+</div>
+<div class="p-stack-md bg-surface-container-low rounded-2xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label-caps text-label-caps">MARCUS T.</p>
+<p class="text-[12px] text-on-surface-variant opacity-60">OCT 02, 2024</p>
+</div>
+<div class="flex text-secondary-container scale-75 origin-right">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<h4 class="font-button mb-2">The Perfect Silhouette</h4>
+<p class="text-on-surface-variant leading-relaxed">Finally a coat that actually achieves that editorial oversized look without drowning the frame. Shipping was surprisingly fast too.</p>
+</div>
+</div>
+<div class="flex justify-center mt-stack-md">
+<button class="font-label-caps text-label-caps underline hover:opacity-60 transition-opacity">VIEW ALL REVIEWS</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-desktop grid grid-cols-4 gap-gutter max-w-container-max mx-auto bg-surface-container-low dark:bg-primary-container text-primary dark:text-on-primary">
+<div class="col-span-1">
+<h2 class="font-headline-md text-headline-md font-bold text-primary dark:text-on-primary mb-6">NOVA</h2>
+<p class="font-body-md text-on-surface-variant opacity-70">Redefining modern luxury through minimalist design and ethical production.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary">SHOP</h4>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Shop All</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Outerwear</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Knitwear</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Accessories</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary">SUPPORT</h4>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Returns</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Shipping</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary">LEGAL</h4>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a>
+<div class="mt-4 flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:opacity-60">brand_awareness</span>
+<span class="material-symbols-outlined cursor-pointer hover:opacity-60">public</span>
+</div>
+</div>
+<div class="col-span-4 mt-stack-lg pt-stack-md border-t border-surface-container-high text-center">
+<p class="font-body-md text-[12px] opacity-40">© 2024 NOVA MINIMALIST FASHION. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(id + '-content');
+            const icon = document.getElementById(id + '-icon');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body></html>

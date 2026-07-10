@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | Everyday Excellence</title>
+<!-- Google Fonts: Geist for Display/Headlines, Inter for Body -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#faf9f9",
+                    "surface-container-highest": "#e3e2e2",
+                    "primary": "#000000",
+                    "on-surface-variant": "#444748",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "surface-container": "#eeeeed",
+                    "outline": "#747878",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1a1c1c",
+                    "tertiary": "#000000",
+                    "secondary-container": "#fe6b00",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "outline-variant": "#c4c7c7",
+                    "on-secondary-fixed": "#351000",
+                    "surface-dim": "#dadada",
+                    "surface-variant": "#e3e2e2",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "primary-fixed": "#e5e2e1",
+                    "secondary": "#a04100",
+                    "surface-container-low": "#f4f3f3",
+                    "inverse-surface": "#2f3131",
+                    "secondary-fixed": "#ffdbcc",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#c9c6c5",
+                    "inverse-on-surface": "#f1f0f0",
+                    "background": "#faf9f9",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#1c1b1b",
+                    "surface-bright": "#faf9f9",
+                    "secondary-fixed-dim": "#ffb693",
+                    "surface-container-high": "#e8e8e8",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "on-tertiary-container": "#838484",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#572000",
+                    "on-primary-container": "#858383",
+                    "tertiary-fixed": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "base": "4px",
+                    "stack-lg": "48px",
+                    "margin-mobile": "20px",
+                    "stack-md": "24px",
+                    "stack-xl": "80px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "12px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Geist"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Geist"],
+                    "headline-lg": ["Geist"],
+                    "label-caps": ["Geist"],
+                    "button": ["Geist"]
+            },
+            "fontSize": {
+                    "display-xl": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #faf9f9;
+            color: #1a1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-20 max-w-container-max mx-auto bg-surface-container-lowest transition-all duration-300" id="top-app-bar">
+<button aria-label="Menu" class="text-primary hover:opacity-60 transition-opacity" onclick="toggleDrawer()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-display-xl text-headline-md font-bold tracking-tighter text-primary">
+            NOVA
+        </div>
+<div class="flex items-center gap-stack-sm">
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<!-- NavigationDrawer (Mobile Overlay) -->
+<div class="fixed inset-0 z-[60] invisible pointer-events-none transition-all duration-500" id="nav-drawer">
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity duration-500" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<aside class="absolute right-0 h-full w-[85%] bg-surface-container-lowest shadow-2xl flex flex-col p-stack-md translate-x-full transition-transform duration-500 ease-in-out" id="drawer-content">
+<div class="flex justify-between items-center mb-stack-xl">
+<span class="font-display-xl text-headline-md font-bold text-primary">NOVA</span>
+<button onclick="toggleDrawer()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<nav class="flex flex-col gap-stack-lg">
+<a class="text-primary font-bold font-label-caps text-label-caps flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span> New In
+                </a>
+<a class="text-on-surface-variant font-medium font-label-caps text-label-caps hover:opacity-60 transition-opacity flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="category">category</span> Collections
+                </a>
+<a class="text-on-surface-variant font-medium font-label-caps text-label-caps hover:opacity-60 transition-opacity flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span> Journal
+                </a>
+<a class="text-on-surface-variant font-medium font-label-caps text-label-caps hover:opacity-60 transition-opacity flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="eco">eco</span> Sustainability
+                </a>
+</nav>
+<div class="mt-auto pt-stack-xl border-t border-surface-container">
+<a class="font-label-caps text-label-caps text-on-surface-variant block mb-4" href="#">Account</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant block mb-4" href="#">Support</a>
+<p class="font-label-caps text-[10px] text-outline mt-stack-md">© 2024 NOVA EDITORIAL</p>
+</div>
+</aside>
+</div>
+<main class="pt-20">
+<!-- 1. Hero Section -->
+<section class="relative w-full h-[751px] overflow-hidden flex flex-col justify-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A high-fashion editorial portrait of a model wearing a minimalist, structured wool coat in deep charcoal gray. The background is a stark, light-gray brutalist concrete wall, creating a clean light-mode aesthetic. Lighting is sharp and direct, casting soft ambient shadows that define the garment's texture. The mood is sophisticated, commanding, and premium, using a palette of blacks, whites, and neutral grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJZyjPvmK5tFctxKc8BP8apAhitGs5nQvfjHRuYOlUf94t7AkPqwEcrMYwLjw4Oo1afbD7B3s6I-EovotFgnMfZW5npCwUKgm8TM9GqtoKO1jBJ4UPDazYx56q2R0ITQwwAd29Pw7VvabSGbKE2ENedw2jP_pmQROHSNAWtDtVxhQfBV6blosWcXeKhwTXqQHqhPkJWZxKBp6w7Ij7z_QAtli-ptVVATXL7iFwUdo_e51tg-Fj0I7S"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile pb-stack-xl text-white">
+<h1 class="font-display-xl text-headline-lg-mobile mb-2 animate-fade-up">Everyday Excellence</h1>
+<p class="font-body-md text-white/90 mb-stack-md max-w-[280px]">Curated essentials designed for the modern architectural life.</p>
+<div class="flex flex-col gap-stack-sm">
+<button class="bg-primary text-on-primary py-4 px-8 rounded-[12px] font-button text-button w-full active:scale-95 transition-transform duration-200">Shop Now</button>
+<button class="border border-white/40 backdrop-blur-md text-white py-4 px-8 rounded-[12px] font-button text-button w-full active:scale-95 transition-transform duration-200">New Collection</button>
+</div>
+</div>
+<!-- Subtle Trust Indicators -->
+<div class="absolute top-4 left-0 w-full flex justify-center gap-stack-md px-margin-mobile">
+<div class="flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]" data-icon="local_shipping">local_shipping</span>
+<span class="font-label-caps text-[10px] uppercase">Free Shipping</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]" data-icon="verified_user">verified_user</span>
+<span class="font-label-caps text-[10px] uppercase">Secure Payment</span>
+</div>
+</div>
+</section>
+<!-- 2. New Collection (Horizontal Scroll) -->
+<section class="py-stack-xl bg-surface">
+<div class="px-margin-mobile mb-stack-md flex justify-between items-end">
+<h2 class="font-display-xl text-headline-md tracking-tight">The SS24 Series</h2>
+<a class="font-label-caps text-label-caps text-primary underline" href="#">View All</a>
+</div>
+<div class="flex overflow-x-auto gap-gutter px-margin-mobile hide-scrollbar snap-x">
+<!-- Item 1 -->
+<div class="min-w-[280px] snap-start">
+<div class="aspect-[3/4] bg-surface-container rounded-[20px] overflow-hidden mb-stack-sm">
+<img class="w-full h-full object-cover" data-alt="A minimalist product shot of a high-quality leather tote bag in a muted cream color. The bag is placed on a light-gray textured surface with soft lighting from the side, creating delicate ambient shadows. The aesthetic is clean and premium, emphasizing the rich texture of the grain and the expert craftsmanship of the stitching." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKHum6_zY9IAjspn5w08xs5Q-b0xM80VOydJWfRP7DZadwufCH6LBpbt43jpxrEUdH3PT3mtSInywdzzGLsUipc5YyGb5GaulfqEddxpF_dG-cFNEdmxEMyYNgZA5g4z9-qVCYAKnhwD4CbYPpzx1786JVnLwCuWGvZJGSzkM3e8TDqcvk3VzqqAeDvxmD5vfE6R3-yIUODkzjWkYs7jJfVdBhHxIZejUXLNRASeKJ2yk4J2W0-g9z"/>
+</div>
+<p class="font-label-caps text-label-caps text-outline mb-1">ACCESSORIES</p>
+<h3 class="font-headline-md text-body-lg font-semibold">Sculpted Tote</h3>
+<p class="text-primary font-bold mt-1">$420</p>
+</div>
+<!-- Item 2 -->
+<div class="min-w-[280px] snap-start">
+<div class="aspect-[3/4] bg-surface-container rounded-[20px] overflow-hidden mb-stack-sm">
+<img class="w-full h-full object-cover" data-alt="Close up of a pair of tailored wool trousers in charcoal gray, folded neatly over a minimalist wooden chair. The scene is shot in a high-key light mode setting with plenty of negative space. The focus is on the fine weave of the wool fabric and the sharp pleat, reflecting a luxury fashion aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLzEQxp88VWrFZ1UDEhAhFlAXAierorShKvt7rUoIkgphbG7Bwo38rfeIGq5ygVumveQTC8ev_JYrRUJEHXT2ctf1AfeO22NF6QFk7ITzEUpP_we7bu6jZ5MDpo39QZ6kyk6a1lJEXejO6Dy4KSW-zLIxT-ALTwakzE2xd91c-NeLxxhqc_RHV6B4Gz0ZDAepAplOR2N6pMvupAzN-mOX0T8Zk-93f09Y3WGOGsC5ohPAK-fd0zy4J"/>
+</div>
+<p class="font-label-caps text-label-caps text-outline mb-1">MENSWEAR</p>
+<h3 class="font-headline-md text-body-lg font-semibold">Tapered Trouser</h3>
+<p class="text-primary font-bold mt-1">$285</p>
+</div>
+<!-- Item 3 -->
+<div class="min-w-[280px] snap-start">
+<div class="aspect-[3/4] bg-surface-container rounded-[20px] overflow-hidden mb-stack-sm">
+<img class="w-full h-full object-cover" data-alt="A model wearing a crisp white oversized poplin shirt, standing in front of an architectural archway. Bright daylight washes over the scene, creating a clean and airy feeling. The overall style is high-end editorial, focusing on form, light, and the purity of the white garment against a neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCibtIDjms1YhN8-Ndw0F2cX64OUYOt6CWHcOJrMStABVGJg9nZmExpQtLcRL-_p6OMc-rVMvyT7H-mCLr08o570dOP8evKUofazLA2DDE0pcXA1hp4CviLN8fdCaVpbmf1hZw62MJOenAxUEMV6qNfBH0W0Bjz8Kbl7DjGxSHg9otCwX3lsIMsP70QjB5ZNJRBNRitnBVQFvhFTlbevstmnNmKyUxzzerWyhcf7Q_RsuWQe5XNG3Pa"/>
+</div>
+<p class="font-label-caps text-label-caps text-outline mb-1">WOMENSWEAR</p>
+<h3 class="font-headline-md text-body-lg font-semibold">Poplin Shell</h3>
+<p class="text-primary font-bold mt-1">$195</p>
+</div>
+</div>
+</section>
+<!-- 3. Brand Story -->
+<section class="py-stack-xl px-margin-mobile bg-primary text-on-primary">
+<span class="font-label-caps text-label-caps text-on-primary-container block mb-stack-md">OUR PHILOSOPHY</span>
+<h2 class="font-display-xl text-headline-lg-mobile leading-tight mb-stack-lg">We believe in the silent authority of quality. No logos, just the finest materials ethically sourced for a lifetime of use.</h2>
+<div class="grid grid-cols-2 gap-gutter border-t border-on-primary-fixed-variant pt-stack-md">
+<div>
+<span class="text-secondary-container font-display-xl text-headline-md block mb-2">01.</span>
+<h4 class="font-label-caps text-label-caps mb-2">SUSTAINABILITY</h4>
+<p class="text-[14px] text-on-primary-container leading-relaxed">Closed-loop manufacturing and 100% recycled packaging.</p>
+</div>
+<div>
+<span class="text-secondary-container font-display-xl text-headline-md block mb-2">02.</span>
+<h4 class="font-label-caps text-label-caps mb-2">PRECISION</h4>
+<p class="text-[14px] text-on-primary-container leading-relaxed">Every stitch serves a purpose, engineered for durability.</p>
+</div>
+</div>
+</section>
+<!-- 4. Categories -->
+<section class="py-stack-xl">
+<div class="px-margin-mobile flex flex-col gap-gutter">
+<!-- Womens -->
+<div class="relative h-[400px] rounded-[20px] overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-fashion shot of a woman in an elegant, minimalist black silk dress walking through a sunlit gallery. The lighting is ethereal, highlighting the fluid movement of the fabric. The composition is artistic and airy, embodying modern luxury and sophistication in a clean light-mode environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp2DLw8wGzqEKGjSKJ1wDhRylV7Zto9mfq4Be0MjzA-FzDRPJH-bVP4-JLltkenKCQUgL9P7DSK2Ilev8tEKt4ghqngsOcv64C8t8XMT3htAm3x-5a5Jw3E_W29s-ycl8R5xRKk5QqFsyCbULxDtXR_1n0C2hm3Fy3tHN3raypdI2BOyoCRq8lqC7zRiUVsRlGT__P9FMY-Nh0BOwxJKoe0sn4ppMc0TWv-6_1cV1nPjVnm29z12fG"/>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white font-display-xl text-headline-md mb-2">Womens</h3>
+<a class="inline-block bg-white text-primary px-6 py-3 rounded-full font-button text-button" href="#">Explore</a>
+</div>
+</div>
+<!-- Mens -->
+<div class="relative h-[400px] rounded-[20px] overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A man wearing a structured navy blazer and a white t-shirt, leaning against a minimalist steel and glass structure. The lighting is cool and professional, creating a sharp modern aesthetic. The focus is on the clean lines and tailored fit of the blazer, set against a high-contrast architectural backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcsMROaBzSeSCLggfeSl4m3x5uy3oAM8xeOL_2qAUN1zmt-zrpROV6Od-JrzDtlIgFByqOW7L7WrJUYKnhenWNvJU_eipvgzKOYL3BdlYG_zOJWb7SM2seiQ4iqW_iO_B8iKlvh9in6CcgmJPh4dGI4H52gpjz6OQ64-W_jM5OuMFSPpk7j95cHlhR0WebwmJ4k1JFedSbVAFKIjspPK0h-wN45Kv15XhheDjU9sO5GkF1qiqfdV_O"/>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white font-display-xl text-headline-md mb-2">Mens</h3>
+<a class="inline-block bg-white text-primary px-6 py-3 rounded-full font-button text-button" href="#">Explore</a>
+</div>
+</div>
+<!-- Accessories -->
+<div class="relative h-[300px] rounded-[20px] overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An artistic arrangement of minimalist jewelry, including a sleek silver watch and a simple band ring, placed on a slab of white marble. The scene is bright and airy, with soft shadows and a high-key light mode feel. The focus is on the metallic sheen and the elegant simplicity of the objects." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7Z9UYON841_E-FXYTNIQ__5D0qTSJZpmr_3JHhPd6sZmmdYSF9aBXqNQ2D4mGncsFpHN08FZ-q1QuEKZWXz4y5sto3WpJxmd5rRo0QFq_ZFKHgnlw6AyA_eETHSwwdyCCJI11B3ho7a0uvXSRuBINVuUn4dy7mJKZ4CU3d8fiRQGM6NmzV0uD56_ZM-NUwrngXrXZcS9BLlVtoV8BHNYh5lo4jLbo6dOIs0r4PnRzFa5O5zJ5mCTu"/>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white font-display-xl text-headline-md mb-2">Accessories</h3>
+<a class="inline-block bg-white text-primary px-6 py-3 rounded-full font-button text-button" href="#">Explore</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Featured Products -->
+<section class="py-stack-xl bg-surface-container-low">
+<div class="px-margin-mobile mb-stack-lg">
+<h2 class="font-display-xl text-headline-md tracking-tight">Curated Selection</h2>
+<p class="text-on-surface-variant font-body-md">Pieces that define a wardrobe.</p>
+</div>
+<div class="grid grid-cols-1 gap-stack-lg px-margin-mobile">
+<!-- Card 1 -->
+<div class="group relative">
+<div class="aspect-square rounded-[20px] overflow-hidden bg-white mb-stack-md relative editorial-shadow">
+<img class="w-full h-full object-cover" data-alt="A minimalist studio shot of a high-end designer knit sweater in a rich oatmeal color, draped gracefully. The lighting is soft and ambient, emphasizing the thick, high-quality wool texture. The overall aesthetic is warm yet incredibly clean and modern, fitting a premium fashion brand's light-mode palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAshZ5t0-iyuvVa-28S5JsLhCqKIvxKuLsyP7-LFmZ2gCYtaDiMz4VgxWyQEgxfkqpLA3otwKiSC44NuhAfU_LfFr2O6duc-7dBbye9hIQQwLxMCxhor713tdVfUpgCUndi4PNO12vD8St9Xm94ScfvfnyFXM5aaZXmUzKT_VDM0Fd2Ws3cnVmPF9N0tjl1dSJx00EK-hIgg1RbVJHofnca4SlmA-6e18hxZOVBC3F3SYbE8gVs663T"/>
+<button class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-primary/90 backdrop-blur-md text-white py-3 px-6 rounded-full font-button text-button opacity-0 group-hover:opacity-100 transition-opacity duration-300">Quick View</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline-md text-body-lg">Cashmere Blend Knit</h4>
+<p class="text-outline text-label-caps">Oatmeal / One Size</p>
+</div>
+<p class="font-bold text-primary">$340</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative">
+<div class="aspect-square rounded-[20px] overflow-hidden bg-white mb-stack-md relative editorial-shadow">
+<img class="w-full h-full object-cover" data-alt="A pair of sleek, black leather Chelsea boots standing on a pristine white surface. The lighting is direct and creates sharp, elegant highlights on the polished leather. The mood is sophisticated and architectural, focusing on the silhouette and premium material of the footwear." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYYxMhFNV9Z-bMUs64defEdxRXiqqPExG_cGLiLr_w_mzu9u_KgaV_WFEh14ydY_sSpMdJ5e_1F-_CTjpMkoo07mZcIXfSVEGQZor9OCx2fyH38363Zp74MhViKbCoPP3m0NSS1rKx7nKylDEXsLJyhDOEcEBGJXUoEdTrdP0HTSYosV0twPC3_xmEz36jeo3EA1_GSQlnBJzqEYtM8vRk4Y1zNzq88ghNDDC-hjcRpTtWpCKt_ZjJ"/>
+<button class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-primary/90 backdrop-blur-md text-white py-3 px-6 rounded-full font-button text-button opacity-0 group-hover:opacity-100 transition-opacity duration-300">Quick View</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline-md text-body-lg">Modern Chelsea Boot</h4>
+<p class="text-outline text-label-caps">Midnight Black</p>
+</div>
+<p class="font-bold text-primary">$495</p>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile mt-stack-xl text-center">
+<button class="w-full border border-primary py-4 rounded-[12px] font-button text-button text-primary hover:bg-primary hover:text-white transition-colors duration-300">Shop All Products</button>
+</div>
+</section>
+<!-- 6. Newsletter -->
+<section class="py-stack-xl px-margin-mobile">
+<div class="bg-surface-container-highest rounded-[24px] p-stack-md py-stack-xl text-center relative overflow-hidden">
+<!-- Subtle background animation placeholder (if needed) -->
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary-container mb-4" data-icon="mail" style="font-size: 40px;">mail</span>
+<h2 class="font-display-xl text-headline-md mb-2">Join the Journal</h2>
+<p class="text-on-surface-variant font-body-md mb-stack-lg max-w-[280px] mx-auto">Get exclusive access to new drops and editorial content.</p>
+<form class="space-y-stack-sm">
+<input class="w-full bg-surface py-4 px-6 rounded-[12px] border-none focus:ring-1 focus:ring-primary font-body-md" placeholder="Email Address" type="email"/>
+<button class="w-full bg-primary text-on-primary py-4 rounded-[12px] font-button text-button transition-transform active:scale-95" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container pt-stack-xl pb-stack-md px-margin-mobile">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col gap-stack-lg mb-stack-xl">
+<div>
+<h3 class="font-display-xl text-headline-md font-bold text-primary mb-4">NOVA</h3>
+<p class="text-on-surface-variant max-w-[240px]">Redefining the modern wardrobe with precision and purpose since 2024.</p>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary border-b border-outline-variant pb-2">SHOP</h4>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">New In</a>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Mens</a>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Womens</a>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Archive</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary border-b border-outline-variant pb-2">INFO</h4>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Shipping</a>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Returns</a>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Terms</a>
+<a class="text-on-surface-variant text-[14px] hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+</div>
+</div>
+<div class="flex gap-stack-md mb-stack-lg">
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center hover:opacity-60 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center hover:opacity-60 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</a>
+</div>
+<div class="border-t border-outline-variant pt-stack-md flex flex-col gap-2">
+<p class="font-label-caps text-[10px] text-outline">© 2024 NOVA EDITORIAL. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-4">
+<a class="font-label-caps text-[10px] text-outline underline" href="#">Privacy Policy</a>
+<a class="font-label-caps text-[10px] text-outline underline" href="#">Cookie Settings</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('nav-drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const content = document.getElementById('drawer-content');
+            
+            if (drawer.classList.contains('invisible')) {
+                drawer.classList.remove('invisible');
+                drawer.classList.add('visible');
+                overlay.classList.replace('opacity-0', 'opacity-100');
+                content.classList.replace('translate-x-full', 'translate-x-0');
+                document.body.style.overflow = 'hidden';
+            } else {
+                overlay.classList.replace('opacity-100', 'opacity-0');
+                content.classList.replace('translate-x-0', 'translate-x-full');
+                setTimeout(() => {
+                    drawer.classList.replace('visible', 'invisible');
+                    document.body.style.overflow = '';
+                }, 500);
+            }
+        }
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('top-app-bar');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-sm', 'h-16');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('shadow-sm', 'h-16');
+                header.classList.add('h-20');
+            }
+        });
+    </script>
+</body></html>

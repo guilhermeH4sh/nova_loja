@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | The New Arrivals</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1c1b1b",
+                    "secondary-fixed": "#ffdbcc",
+                    "outline": "#747878",
+                    "on-secondary-fixed": "#351000",
+                    "on-secondary-container": "#572000",
+                    "surface-container-low": "#f4f3f3",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "on-primary-container": "#858383",
+                    "secondary-container": "#fe6b00",
+                    "on-background": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "surface": "#faf9f9",
+                    "secondary-fixed-dim": "#ffb693",
+                    "on-surface-variant": "#444748",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary": "#000000",
+                    "on-surface": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#a04100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e3e2e2",
+                    "surface-container": "#eeeeed",
+                    "on-tertiary-container": "#838484",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "background": "#faf9f9",
+                    "surface-bright": "#faf9f9",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "outline-variant": "#c4c7c7",
+                    "surface-variant": "#e3e2e2",
+                    "inverse-surface": "#2f3131",
+                    "inverse-primary": "#c9c6c5",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "primary": "#000000",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-primary-fixed-variant": "#474646",
+                    "inverse-on-surface": "#f1f0f0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "stack-xl": "80px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "base": "4px",
+                    "margin-mobile": "20px",
+                    "stack-lg": "48px",
+                    "container-max": "1440px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Geist"],
+                    "headline-lg": ["Geist"],
+                    "display-xl": ["Geist"],
+                    "body-md": ["Inter"],
+                    "button": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-xl": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .product-card:hover .wishlist-btn { opacity: 1; transform: translateY(0); }
+        .product-card .wishlist-btn { opacity: 0; transform: translateY(4px); transition: all 0.3s ease; }
+        .sticky-sidebar { height: calc(100vh - 120px); }
+        body { background-color: #faf9f9; }
+    </style>
+</head>
+<body class="font-body-md text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto bg-surface dark:bg-primary-container transition-all duration-200 ease-in-out">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary dark:text-on-primary">NOVA</div>
+<div class="hidden md:flex items-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-primary dark:text-on-primary border-b-2 border-primary dark:border-on-primary pb-1 hover:opacity-60 transition-opacity duration-300" href="#">New In</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Sustainability</a>
+</div>
+<div class="flex items-center gap-gutter">
+<div class="hidden md:block relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="bg-surface-container-low border-none rounded-full py-2 pl-10 pr-4 text-body-md w-48 focus:ring-1 focus:ring-primary" placeholder="Search" type="text"/>
+</div>
+<button class="text-primary dark:text-on-primary hover:opacity-60 transition-opacity"><span class="material-symbols-outlined">account_circle</span></button>
+<button class="text-primary dark:text-on-primary hover:opacity-60 transition-opacity"><span class="material-symbols-outlined">shopping_bag</span></button>
+</div>
+</nav>
+<main class="pt-[88px] max-w-container-max mx-auto px-margin-desktop pb-stack-xl">
+<!-- Category Header -->
+<header class="flex justify-between items-end mb-stack-lg pt-stack-md">
+<div>
+<nav class="flex gap-2 text-on-surface-variant font-label-caps text-[10px] mb-2 uppercase tracking-widest">
+<a href="#">Home</a> <span>/</span> <a href="#">Shop</a> <span>/</span> <span class="text-primary">New Arrivals</span>
+</nav>
+<h1 class="font-headline-lg text-headline-lg">The New Arrivals</h1>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase pb-2">
+                124 Results
+            </div>
+</header>
+<div class="flex gap-gutter items-start">
+<!-- Sticky Sidebar Filters -->
+<aside class="w-64 sticky top-[108px] sticky-sidebar overflow-y-auto pr-4 scrollbar-hide">
+<div class="space-y-stack-lg">
+<!-- Category Filter -->
+<section>
+<h3 class="font-label-caps text-label-caps mb-stack-md uppercase border-b border-surface-container pb-2">Category</h3>
+<ul class="space-y-3 font-body-md">
+<li class="flex justify-between items-center group cursor-pointer text-primary font-medium">
+<span>Outerwear</span>
+<span class="text-[10px] opacity-40 group-hover:opacity-100">(32)</span>
+</li>
+<li class="flex justify-between items-center group cursor-pointer text-on-surface-variant hover:text-primary transition-colors">
+<span>Knitwear</span>
+<span class="text-[10px] opacity-40 group-hover:opacity-100">(24)</span>
+</li>
+<li class="flex justify-between items-center group cursor-pointer text-on-surface-variant hover:text-primary transition-colors">
+<span>Tops</span>
+<span class="text-[10px] opacity-40 group-hover:opacity-100">(45)</span>
+</li>
+<li class="flex justify-between items-center group cursor-pointer text-on-surface-variant hover:text-primary transition-colors">
+<span>Accessories</span>
+<span class="text-[10px] opacity-40 group-hover:opacity-100">(23)</span>
+</li>
+</ul>
+</section>
+<!-- Size Filter -->
+<section>
+<h3 class="font-label-caps text-label-caps mb-stack-md uppercase border-b border-surface-container pb-2">Size</h3>
+<div class="grid grid-cols-4 gap-2">
+<button class="h-10 border border-outline-variant hover:border-primary font-label-caps text-[11px] transition-all">XS</button>
+<button class="h-10 border border-primary bg-primary text-on-primary font-label-caps text-[11px] transition-all">S</button>
+<button class="h-10 border border-outline-variant hover:border-primary font-label-caps text-[11px] transition-all">M</button>
+<button class="h-10 border border-outline-variant hover:border-primary font-label-caps text-[11px] transition-all">L</button>
+<button class="h-10 border border-outline-variant hover:border-primary font-label-caps text-[11px] transition-all">XL</button>
+</div>
+</section>
+<!-- Color Filter -->
+<section>
+<h3 class="font-label-caps text-label-caps mb-stack-md uppercase border-b border-surface-container pb-2">Color</h3>
+<div class="flex flex-wrap gap-3">
+<button class="w-6 h-6 rounded-full bg-[#0B0B0B] ring-1 ring-offset-2 ring-primary" title="Black"></button>
+<button class="w-6 h-6 rounded-full bg-[#E5E2E1] ring-1 ring-offset-2 ring-transparent hover:ring-outline-variant" title="Stone"></button>
+<button class="w-6 h-6 rounded-full bg-[#444748] ring-1 ring-offset-2 ring-transparent hover:ring-outline-variant" title="Charcoal"></button>
+<button class="w-6 h-6 rounded-full bg-[#FFFFFF] border border-outline-variant ring-1 ring-offset-2 ring-transparent hover:ring-outline-variant" title="White"></button>
+<button class="w-6 h-6 rounded-full bg-[#A04100] ring-1 ring-offset-2 ring-transparent hover:ring-outline-variant" title="Rust"></button>
+</div>
+</section>
+<!-- Price Filter -->
+<section>
+<h3 class="font-label-caps text-label-caps mb-stack-md uppercase border-b border-surface-container pb-2">Price Range</h3>
+<div class="space-y-4">
+<input class="w-full h-1 bg-surface-container-highest appearance-none cursor-pointer accent-primary" type="range"/>
+<div class="flex justify-between font-label-caps text-[11px]">
+<span>$0</span>
+<span>$1,200</span>
+</div>
+</div>
+</section>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-1">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-gutter gap-y-stack-lg">
+<!-- Product Card 1 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A studio-lit professional fashion photograph of a minimalist wool coat in charcoal gray, worn by a model in a high-fashion pose. The background is a clean, neutral white studio setting reflecting the NOVA brand's premium editorial aesthetic. The lighting is soft and directional, highlighting the texture of the fabric. High contrast and sharp focus on the garment's clean architectural lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe2Lfe1p66sclplRMJcFZ7-5ozVh31fOG29Xw0APy5YGDBEB7ECeSFBb9fdusxj056RpGoHO1tHvU57hnAbe2joIsVe3jjdsWliWoPnhBWEYUNs3Fm1-piCJymT8OuIsm71etsXIhsJ_bq7FvtH6oCAXsAdaUoDdWLv0ur9bSpwjPa5uaDAsZ2XCL4Chx9xlbDQW2KYi3Jqbvq69_dMIdLlIjgYOmBPDqx6H7PzlmVZAsotvx1q7GB"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4 bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+                                QUICK ADD
+                            </div>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Sculpted Wool Overcoat</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$495.00</p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist editorial shot of a cream-colored oversized cashmere turtleneck sweater draped elegantly. The aesthetic is clean and luxurious, emphasizing premium quality and natural fibers. Soft ambient lighting creates subtle shadows in the knit's texture. The color palette consists of warm whites and soft grays, aligned with high-end luxury fashion photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXi4ZQlRpDwt3EFJi5M1OeaihZENfMs_bRtnieXkfyh6A68rjmZ4m_CsXDtwaMVmEztoMjIe1Gv7EdtWdccxQRkf_TxXxqXCW3WRNvn2AunLbvkj9xNJrcR2pIY1kTpjoSPMvc6NNchMK6d88kDgWYDOc8hYrFDKiKDNjTxgjkITmPslmV_uVE6RxKF4BSsyO7KmJBKdNbyzxRxCsg3VcD3RnSyjuxvGkDt6Tx_kGOulS6MFB2szSx"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Cashmere Relaxed Knit</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$320.00</p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High-resolution fashion photography of a pair of wide-leg tailored trousers in a deep navy blue, displayed in a minimalist architectural space. The image focuses on the sharp pleats and structural silhouette of the garment. The lighting is bright and airy, consistent with a premium light-mode digital storefront." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKFt9hDeaXCKISh_OiMs_UQ4ke07tFH-WGbMD_kWsEWwKFjphtxTxZIlJSeeEs2szQ9B6xgFmbBtpuvLIwA_DOEBNQzZPSjrNKooavhL_6txUSm0oPrc6C-_UztoGpc9uXY5I1U2ZtN9MSf3R_dVkeffxx7Q8u_05x444Xx5ttjeaK2fsHIOCPu3s1MqPraqM24Ima82-X6B9-fKHifNnLUmDbup7lTJh_rHFqCMsGNdTrnAICGbz5"/>
+<div class="absolute top-4 left-4 border border-primary bg-white px-2 py-1 font-label-caps text-[10px] tracking-widest text-primary">NEW</div>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Structured Pleat Trouser</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$245.00</p>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A detailed shot of a premium leather tote bag in rich espresso brown, placed on a marble plinth. The lighting is sophisticated, with sharp highlights on the leather grain. The background is a minimalist gallery wall. This shot captures the intersection of architectural structure and luxury craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuG7rniY_c2gCj3j5qcFnWV0dGXOj14VY3Jr1UtaXNAog0b_DxzST_y42HVb4OUGSQg40PdokQkIG4cBEKxlU2xBANwpgZnoJoUMxfnwr3qVb4kMCVIadAfv2_o9haMVykzkStMDnpivvZ0PlJFl_D2pbFoLvJ4vXFh-njwNTpx1UIYlLHALR42rRb6sDtQuCjZKBCjnNmKbtWUzXM52rf2e9FRdJsZ82Tr5MkjS3d4o2jaobWdJ3K"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Archival Leather Tote</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$580.00</p>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional fashion shot of a crisp white poplin shirt with architectural cuff details, worn by a model in a minimalist setting. The high-key lighting emphasizes the clean, bright white of the fabric against a soft gray background. The focus is on the precision tailoring and minimalist design language of the NOVA brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaPD54ZgrTsJrrkFvOIMNPAH7udKhGCodvdpZ_I4Ngwg3nLfIRTH4U3XNcC3YvMHJ_Ul8Pru4SX3VjMTKkbBc1YbGu879SONFH56uB4qmGVTXKvHuY-sQz_KaJy0yLh8PpDyRQyivV2fx5QK5rBUbcfcqaeDw--D68NEnbGi2Zp9o47W-hyauOBjtmy4jOMBU3D7zJotkbr_4YOvnUZ9Tdtrm-tg6GpOJwp5ATEQCwAPC_UqMPhara"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Signature Poplin Shirt</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$185.00</p>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An editorial closeup of a charcoal grey merino wool blazer, emphasizing the subtle texture and hand-finished lapel details. The lighting is sophisticated, using shadows to define the garment's structure. The aesthetic is clean, masculine, and highly curated for a luxury fashion context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBICnlqASBJxDh9qNm8S6V2eiOa9T7YHAwC9bZAhzMATNCItctEJ562bN0-1vjuJGryTbPHv3o6vDebGlCfXlMhrljjqggbPb41stInYZR9TVk7hh699wZGP2AcmX-JEN9qvGUgCECsKTkZ01gi_oyVaeOndQZyUgERW5gvuojtxIh1G1ROfbSqor_mdWruy36fQB2tG2KpwfvgGNyuQgl0s4sOR5XQ62bSwpnr0B2dfDdpXUDcDS7s"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Unstructured Merino Blazer</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$425.00</p>
+</div>
+</article>
+<!-- Product Card 7 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A full-length fashion photograph of a black midi dress with an asymmetric hemline, styled with minimalist sandals. The background is an architectural concrete wall with dramatic shadows. The mood is confident and sophisticated, using a high-contrast black and white palette to highlight the silhouette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQrDCTd1m7O40NtUVXZqnzOPaP9HZMTbDDMKrsX9wks1n_X2ibJrevY5E_9NUiGBKLMtyERGDEr72Nj9T6fIAokLM9C4IyUzqE3a-IU_ONnyX5Hb8i2XCVlxtKCzpq93VS4XrdfQTEo49uJmqkF6a-qAlmysTyPte2CqSCEp8b3Bup2fkLH3xp3-yBFMSh_J0tl9l5eJxDhx7dnYVyRShrXjFIThgHpgDhR2QRhDz-cfuJ29IwQ0yQ"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Asymmetric Wrap Dress</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$380.00</p>
+</div>
+</article>
+<!-- Product Card 8 -->
+<article class="product-card group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low mb-4 rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist close-up shot of heavy-weight silk lounge pants in a soft olive green. The fabric reflects light with a subtle sheen, demonstrating the premium material quality. The composition is artistic and clean, focusing on the drape and flow of the textile within a serene, high-end editorial environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtIiqcs9nYyBIVS2w9wWX5nO2ng58IT1YvJwikCaMvG8IynmhI0RnymGYq-YfbM2eVupDnJhR83PvNP3gUJ7WOx9cOaewqvITwJywQe-v0IdPXMmNf_yEfuyY3iG10w5MSodu932XIt-vxzmpcVNVHHJit7CVmuqVfQhRQ9P2eqvNdMG6uLcvKBSjdJw-jumG5Wd4DzdZEf2dzwZ4XU2Y8cZlp5j3Ee6p508atiCAgQyIrAn4avs-L"/>
+<button class="wishlist-btn absolute top-4 right-4 bg-white/80 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-body-md text-on-surface mb-1 group-hover:underline">Heavy Silk Lounge Pant</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">$295.00</p>
+</div>
+</article>
+</div>
+<!-- Load More / Pagination -->
+<div class="mt-stack-xl flex flex-col items-center gap-stack-md">
+<p class="font-label-caps text-[11px] text-on-surface-variant uppercase">Showing 8 of 124</p>
+<div class="w-48 h-[1px] bg-surface-container-highest relative">
+<div class="absolute left-0 top-0 h-full bg-primary w-[15%]"></div>
+</div>
+<button class="px-10 py-4 border border-primary text-primary font-button hover:bg-primary hover:text-on-primary transition-all duration-300 rounded-xl">Load More</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-desktop bg-surface-container-low dark:bg-primary-container">
+<div class="max-w-container-max mx-auto grid grid-cols-4 gap-gutter">
+<div class="col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-on-primary mb-6">NOVA</div>
+<p class="font-body-md text-on-surface-variant pr-8">Curating the future of minimalist essentials. Built on the principles of longevity, architectural structure, and ethical craftsmanship.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary dark:text-on-primary font-bold uppercase mb-2">Shop</h4>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Shop All</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">New Arrivals</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Best Sellers</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary dark:text-on-primary font-bold uppercase mb-2">Client Services</h4>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Returns</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Contact</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-container transition-colors" href="#">Shipping Info</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-primary dark:text-on-primary font-bold uppercase mb-2">Join the Journal</h4>
+<p class="font-body-md text-on-surface-variant mb-4">Weekly perspectives on design and conscious living.</p>
+<div class="flex">
+<input class="bg-surface border-none p-3 w-full text-body-md focus:ring-0" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary px-4 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto border-t border-surface-container mt-stack-xl pt-10 flex justify-between items-center">
+<p class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">© 2024 NOVA MINIMALIST FASHION. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-[10px]" href="#">INSTAGRAM</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-[10px]" href="#">PINTEREST</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-[10px]" href="#">TIKTOK</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Wishlist button toggle
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const icon = this.querySelector('.material-symbols-outlined');
+                if (icon.style.fontVariationSettings.includes("'FILL' 1")) {
+                    icon.style.fontVariationSettings = "'FILL' 0, 'wght' 300";
+                    icon.classList.remove('text-secondary-container');
+                } else {
+                    icon.style.fontVariationSettings = "'FILL' 1, 'wght' 300";
+                    icon.classList.add('text-secondary-container');
+                }
+            });
+        });
+
+        // Sticky Header scroll effect
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-sm', 'py-3');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('shadow-sm', 'py-3');
+                nav.classList.add('py-4');
+            }
+        });
+    </script>
+</body></html>

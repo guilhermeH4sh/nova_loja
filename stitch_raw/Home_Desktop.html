@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | Minimalist Fashion</title>
+<!-- Tailwind CSS with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Geist for headlines, Inter for body -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1c1b1b",
+                    "secondary-fixed": "#ffdbcc",
+                    "outline": "#747878",
+                    "on-secondary-fixed": "#351000",
+                    "on-secondary-container": "#572000",
+                    "surface-container-low": "#f4f3f3",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "on-primary-container": "#858383",
+                    "secondary-container": "#fe6b00",
+                    "on-background": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "surface": "#faf9f9",
+                    "secondary-fixed-dim": "#ffb693",
+                    "on-surface-variant": "#444748",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary": "#000000",
+                    "on-surface": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#a04100",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e3e2e2",
+                    "surface-container": "#eeeeed",
+                    "on-tertiary-container": "#838484",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "background": "#faf9f9",
+                    "surface-bright": "#faf9f9",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "outline-variant": "#c4c7c7",
+                    "surface-variant": "#e3e2e2",
+                    "inverse-surface": "#2f3131",
+                    "inverse-primary": "#c9c6c5",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "primary": "#000000",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-primary-fixed-variant": "#474646",
+                    "inverse-on-surface": "#f1f0f0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "stack-xl": "80px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "base": "4px",
+                    "margin-mobile": "20px",
+                    "stack-lg": "48px",
+                    "container-max": "1440px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Geist"],
+                    "headline-lg": ["Geist"],
+                    "display-xl": ["Geist"],
+                    "body-md": ["Inter"],
+                    "button": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-xl": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #faf9f9; color: #1a1c1c; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .font-label-caps { font-family: 'Geist'; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto bg-surface">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">NOVA</div>
+<nav class="hidden md:flex gap-10">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1 transition-all duration-200 ease-in-out" href="#">New In</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant opacity-100 hover:opacity-60 transition-opacity duration-300" href="#">Sustainability</a>
+</nav>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-60 transition-opacity duration-300" data-icon="search">search</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-60 transition-opacity duration-300" data-icon="account_circle">account_circle</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-60 transition-opacity duration-300" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative w-full h-[921px] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A cinematic, high-fashion editorial portrait of a model in a minimalist architectural setting. The lighting is dramatic with soft shadows, highlighting a structured beige oversized coat and black tailored trousers. The color palette is muted, focusing on whites, blacks, and earth tones to reflect a premium editorial aesthetic. The composition uses wide negative space to evoke a sense of calm authority and luxury." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0_B0pf81Apb6zne8rNEefsqY7sq4fCmnl0pp7pelbZz2mQy0hvzM0VUrk-zKI9dJpN7T27yMKGNmEmTcSag1P9WGQInDObat63GSYOMCwJDEaek619fhxokKHnGsj2uk7i2opJJUkL1Qi-yGyQzOR-M444em1rV3FQnAv3aG_6Dptpv_bpEXPpGZL7gSQvIjej16wTJF-adlA0NdcyG8GV5AXsSUsb_zY9y_Zmk06q0MbDDo-JFC1')"></div>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="relative z-10 flex flex-col justify-end h-full px-margin-desktop pb-stack-xl max-w-container-max mx-auto">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-white mb-4 block">SPRING/SUMMER 2024</span>
+<h1 class="font-display-xl text-display-xl text-white mb-8 leading-none">THE ART OF REDUCTION.</h1>
+<a class="inline-block px-12 py-5 bg-white text-primary font-button text-button rounded-xl hover:bg-opacity-90 transition-all duration-300 transform hover:scale-[1.02]" href="#">Shop Now</a>
+</div>
+</div>
+</section>
+<!-- SS24 Series: Product Grid -->
+<section class="px-margin-desktop py-stack-xl max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">SS24 Series</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">Precision-cut essentials for the modern silhouette.</p>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary hover:opacity-60 transition-opacity" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden rounded-xl mb-stack-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A studio shot of a high-end minimalist linen blazer in ivory white, displayed on a ghost mannequin or subtle editorial model. The background is a clean, neutral gray to emphasize the fabric texture and structural silhouette. Soft, even lighting eliminates harsh shadows, maintaining a premium e-commerce look. Part of a cohesive minimalist fashion brand's summer collection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsLQ64KI2OWbwKkAy9Mq5a3t35NxjSAszHmroc1lR8EfwQSTXf-QlnyPwRGMMZ4BlkpEsygshmyuF6qN8qBCyKr0g-9z7degZNNC-MzqMra9atnZ9R5lySW1Slxi4gPVpM3WlAid6NtDjV7Q1gbKVkZZF2d4JK9hLDu3Wk43QTLM5jHrMANX1SsuHT2luHB_LvuQf5x0QxSpFRzYpn0m0vO1I3vwtJ_OgwQNcFijdd7jyolrYCMiob"/>
+<span class="absolute top-4 left-4 bg-primary text-white font-label-caps text-[10px] px-2 py-1 rounded-sm">NEW IN</span>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Structured Linen Blazer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Ivory White</p>
+</div>
+<p class="font-body-md text-body-md font-semibold">$340</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden rounded-xl mb-stack-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated close-up of charcoal grey tailored trousers crafted from premium wool blend. The photo highlights the sharp pleat down the leg and the subtle texture of the high-quality fabric. The background is a soft, ambient white, creating a high-contrast and clean aesthetic consistent with luxury fashion branding. Minimalist and architectural in feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTQMK55RQXYTuznOVeE7eURdHDP5ARSr6fF6RcNMCpyxqZ4QEO0oRH32pTmepoAO2_2uxfHdjoYsaYrjFZ7NV8E88EpZZvWM-br72JiO-9czqd_YruBB6yVI8s-A3RLlBATOitso2iQl6Sq1QnZ2AK4pJeaawyrL2-8rsaVyshWm2bKMosfzUhQdQp20I3A6t6LxrinCqArKEV-DYYztzOBlQE9cQ5jaPlvKqvrLswZUtF9NhPqoy_"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Wide-Leg Tailored Trouser</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Charcoal</p>
+</div>
+<p class="font-body-md text-body-md font-semibold">$220</p>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden rounded-xl mb-stack-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A high-fashion editorial product shot of a black silk slip dress. The fabric catches the light with a soft, expensive sheen, showcasing its fluid movement. The model is positioned against a minimalist concrete wall, emphasizing the contrast between the delicate silk and the raw architectural surroundings. The mood is sophisticated, dark, and elegant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC20EdZYQZki66ya2vVsMLh_uto4ER5ly3IG-2CKmG1pTq1ZKrOC4eHnpCJa5vbvdLEpvpIRjY1auASmTiXuBdXtQWUCRmnnmQyfAiY7Z3rRPkyn6i55TmwE40ivG7hqQvNazJ0zkyIBd4dJ4WG_-q7XF_mwzlkBDy3dkxZ1YGUn6_l_1zowoCLD3dDIfnqYuZhB2rcHegiFeU3dsDOwOQ9GqlLrHAAoBZRqyPqnbA5pCXWRsDneYC4"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Raw Silk Bias Dress</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Midnight Black</p>
+</div>
+<p class="font-body-md text-body-md font-semibold">$280</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section -->
+<section class="bg-primary py-stack-xl text-white">
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-display-xl text-headline-lg md:text-display-xl mb-stack-md leading-tight">WE BELIEVE IN<br/><span class="text-secondary-container">LESS, BUT BETTER.</span></h2>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-lg mb-stack-lg">
+                        NOVA is founded on the principles of architectural clarity and sustainable longevity. We discard the noise of trends to focus on the essential—the cut, the fabric, and the wearer.
+                    </p>
+<div class="flex gap-12">
+<div>
+<div class="font-headline-md text-secondary-container mb-2">100%</div>
+<div class="font-label-caps text-label-caps opacity-80 text-white">ORGANIC COTTON</div>
+</div>
+<div>
+<div class="font-headline-md text-secondary-container mb-2">LOCAL</div>
+<div class="font-label-caps text-label-caps opacity-80 text-white">CRAFTSMANSHIP</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-primary-container rounded-2xl overflow-hidden border border-outline/20">
+<img class="w-full h-full object-cover opacity-80" data-alt="An abstract, high-contrast close-up shot of architectural shadows falling across a piece of draped white fabric. The composition is geometric and minimalist, highlighting the interplay between light and dark. This image serves as a visual metaphor for the brand's philosophy of clarity and simplicity. The lighting is sharp and deliberate, creating a sense of calm authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAD5IfbrBBoVmFVDrwm5FfBkfXqtRuw5Zf0nTmWGJKzjZJkiFYRtSITC-SCWTFg3RJdqIgdQi3-VnIvI27CgHkeSClR16FMhmbbeMLcVEjsgFoSLn4NQ_Tzq8zVmDoeeLY3Fw8reSesV39WJpe-L7j5d7yD5NHXKH9LSbPl2lWoCjcRQnBsKCjVVwyDV9ngHIWm3EoDLvM0culx5Ac2Byx5RdA6l36ddfvgTL1pg1mVOIxWu75CHvN"/>
+</div>
+<div class="absolute -bottom-8 -left-8 p-8 bg-secondary-container text-white rounded-xl max-w-xs hidden lg:block">
+<p class="font-label-caps text-label-caps leading-relaxed">OUR COMMITMENT: EVERY PIECE IS DESIGNED TO LAST A DECADE, NOT A SEASON.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers / Bento Grid -->
+<section class="px-margin-desktop py-stack-xl max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-lg text-center">Curated Icons</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-gutter h-[800px]">
+<div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A full-length editorial shot of a model wearing the brand's signature oversized cashmere sweater in oat color, paired with slim-fit trousers. The model is standing in a brightly lit, minimalist white studio. The focus is on the luxurious texture of the knitwear and the effortless silhouette. High-key lighting creates a soft, approachable yet premium vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvpJlsLRxv60YmzVbpsAodVTq0NJDA9JASIZGAcHdoGVxN-XBUDtDbFp6ijthPUmNF_MG2rfB5sX9rnZbTfM5-xgR-KK0w4wqLt8pS5YQpzvDdZcpvnkHxdwkECgsbZEqS-bnAKE-HCCPvIGBCUN-V_Ste8GckJ0wIa71q6z3nXIv7okeeAnfzoBgWPunHNlkDnKTkooZyB2U88mKFotgopyCjZkqf_9v5nbXvcFO2EjURI1G6L_h3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8">
+<span class="font-label-caps text-label-caps text-white/80 mb-2">MOST LOVED</span>
+<h4 class="font-headline-lg text-white">The Signature Oversized Knit</h4>
+<button class="mt-4 text-white border-b border-white w-fit font-label-caps text-label-caps hover:opacity-60 transition-opacity">Shop the Icon</button>
+</div>
+</div>
+<div class="md:col-span-2 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A focused close-up on a pair of minimalist leather chelsea boots in matte black. The lighting is moody and directional, casting shadows that define the sleek, unadorned design and the high-quality grain of the leather. The background is dark and textured, reinforcing a sense of premium craftsmanship and urban sophistication." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwm9JA-YF5MANtwHZZl1lzYPNa87McJirMmYeqqHHXpFWK01I_0CmOaJl-3SBElOgrrHjRmSwR36_q4qSNiZne0Pp0XohiiIuy1myqg6BGaZL1wo4K90JKxwJcrnZKvjkRwECK65DQrM75Cta8ejQSwWBWamivOEiP_t9s2DaG8Y_L9_yUmk7mgcI1BUFyQjeZIAXa9I4NtB20J9Wf32CaCOIjARHic6PmZDeA1zTrbDZXHt0PY-65"/>
+<div class="absolute inset-0 bg-black/20 flex flex-col justify-end p-8">
+<h4 class="font-headline-md text-white">Archival Footwear</h4>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist accessories flat lay featuring a black leather card holder and a simple silver watch with a white face. The items are arranged on a clean, light grey stone surface with sharp, direct lighting that creates crisp shadows. The overall aesthetic is precise, clean, and modern, targeting a tech-savvy and fashion-conscious audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRtC6O1AQgVI_nvbOxOuXY_G7uJUGCTEj0CN0kFZvIRnG8edK2kO6H2cjEj8jDUjwda8hISajN--Dj5RSe4rj9Fmbl2RaU1SGLaVfbHZxPzElqztsbDc7GCuvX459TXsoOX6YIoPvq3isryvddLq55LsAk_yMj-glOyaY2nsRu-PBDMX73QDOe1qNyVV-M7_RhqWtFFR0NcCt4s5Hyt8NQa44cRTYpFD2MC2Q-g_HmCLJkwtBn3zSc"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A stylish lifestyle shot of a designer tote bag in structured canvas and leather trim, resting on a minimalist wooden bench. The setting is a sunlit garden with soft-focus greenery in the background, suggesting a versatile, everyday luxury. The lighting is natural and warm, creating a sense of effortless, high-end living." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhKD0w_Z0x9Osy9BmJAvfoCTPtq2hP_kmwRfQ9Jwso4ftjGTiwQ-MyoR6mpCCub1-btvvAOrGVa-kiEI7SrIKf7-ma_S5yQXGdV8r8z2J7K1RJy58Ici1Yk_2c9OVvYStteNUZEsH3ijVOe0ZGCihXAUdDdmS7-Y5VpsXE22rZzFw-m2yC3j5600zukplm_jEf_M2SeWEnKCgB4xrja5JSxkfLGPc9fH4uhFeMNe2LJFAXf3ExRCOH"/>
+</div>
+</div>
+</section>
+<!-- Newsletter / Journal Section -->
+<section class="bg-surface-container-low px-margin-desktop py-stack-xl">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">THE NOVA JOURNAL</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-md">Stories of Design and Intent.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mb-stack-lg">
+                        Receive monthly curations on minimalist living, architectural inspiration, and early access to our seasonal capsules.
+                    </p>
+<form class="flex gap-0 border-b border-primary w-full max-w-md">
+<input class="bg-transparent border-none focus:ring-0 w-full py-4 px-0 font-body-md text-body-md placeholder:text-outline/60" placeholder="Email Address" type="email"/>
+<button class="font-label-caps text-label-caps text-primary uppercase py-4" type="submit">Join</button>
+</form>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="aspect-video bg-white rounded-lg overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-300" data-alt="An editorial blog image showing a minimalist home office with a single designer chair, a clean white desk, and one large green plant. The aesthetic is extremely clean and organized, representing the 'less is more' lifestyle promoted by the brand. Natural light floods the space from a large window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBmoWIciuQRhfdoksQf1cFXH5eJ2wLeTML6RRzH9na-ZUhAXWRvi6EXXuy16FsFagSfoF4RIuyI_yReQuSH54Qry2q2qIR2obkdOvdbhfD1GrZxlA_0rtKotT9cih_HrPYkegopEz-bqgJUWR-UkbxFmZNsWYL06c0PhpU2Mh09Ka3LrqyYsnZHGGBSLd7QNLWlDJh14Uj_TN76Rpo0ANdF6XpPYBr0aWETKw2SXukP1V3NL7Az1w6"/>
+</div>
+<h5 class="font-label-caps text-[10px] text-primary">01. THE MINIMALIST HOME</h5>
+</div>
+<div class="space-y-4 pt-12">
+<div class="aspect-video bg-white rounded-lg overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-300" data-alt="A portrait of a local artisan working with a vintage sewing machine in a sunlit studio. The image captures the focus and detail of manual craftsmanship, with threads and fabric scraps visible on a wooden table. This highlights the brand's commitment to quality and ethical production." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGalUjlUSkwxdPMJNFsz6EOHY_6APmcrE1qRqpPhyT6YgCadAPR8lsyajQBHG5i2aSXw3geFboRpKfWLwQ13l0mLp3DZjeOE16gUsoBgkPXTBzQCE1O2J2fGCrfdYB1uyaG-8sRBgdo6PrB_fgxq_HZ7XArhgMvCKW0R3xdCJnRct2ys7OAi1Ciz3nIKt66W5BK7knoke-D9zopdgkA4ssWyvWEVVC_-d15qUiygNxmYtFiyMKITfs"/>
+</div>
+<h5 class="font-label-caps text-[10px] text-primary">02. MEET THE MAKERS</h5>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full py-stack-xl px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-6">
+<div class="font-headline-md text-headline-md font-bold text-primary">NOVA</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                Redefining the modern wardrobe through essential silhouettes and sustainable practices.
+            </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary transition-colors" data-icon="facebook">face_nod</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary transition-colors" data-icon="camera">camera</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary transition-colors" data-icon="language">language</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="font-label-caps text-label-caps text-primary font-bold">SHOP</h6>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Shop All</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">New Arrivals</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Outerwear</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Accessories</a>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="font-label-caps text-label-caps text-primary font-bold">CLIENT CARE</h6>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Returns</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Size Guide</a>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="font-label-caps text-label-caps text-primary font-bold">VISIT</h6>
+<p class="font-body-md text-body-md text-on-surface-variant">Flagship Store<br/>24 Rue de Rivoli<br/>Paris, France</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">© 2024 NOVA MINIMALIST FASHION. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+        // Simple Scroll Reveal Effect for sections
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'ease-out', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Sticky Header behavior
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const header = document.querySelector('header');
+            
+            if (currentScroll <= 0) {
+                header.classList.remove('shadow-sm');
+                return;
+            }
+            
+            if (currentScroll > lastScroll) {
+                // Scrolling down
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                // Scrolling up
+                header.style.transform = 'translateY(0)';
+                header.classList.add('shadow-sm', 'bg-white/95', 'backdrop-blur-md');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>

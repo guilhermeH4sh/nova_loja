@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | Signature Wool Overcoat</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#faf9f9",
+                    "surface-container-highest": "#e3e2e2",
+                    "primary": "#000000",
+                    "on-surface-variant": "#444748",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "surface-container": "#eeeeed",
+                    "outline": "#747878",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1a1c1c",
+                    "tertiary": "#000000",
+                    "secondary-container": "#fe6b00",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "outline-variant": "#c4c7c7",
+                    "on-secondary-fixed": "#351000",
+                    "surface-dim": "#dadada",
+                    "surface-variant": "#e3e2e2",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "primary-fixed": "#e5e2e1",
+                    "secondary": "#a04100",
+                    "surface-container-low": "#f4f3f3",
+                    "inverse-surface": "#2f3131",
+                    "secondary-fixed": "#ffdbcc",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#c9c6c5",
+                    "inverse-on-surface": "#f1f0f0",
+                    "background": "#faf9f9",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#1c1b1b",
+                    "surface-bright": "#faf9f9",
+                    "secondary-fixed-dim": "#ffb693",
+                    "surface-container-high": "#e8e8e8",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "on-tertiary-container": "#838484",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#572000",
+                    "on-primary-container": "#858383",
+                    "tertiary-fixed": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "base": "4px",
+                    "stack-lg": "48px",
+                    "margin-mobile": "20px",
+                    "stack-md": "24px",
+                    "stack-xl": "80px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "12px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Geist"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Geist"],
+                    "headline-lg": ["Geist"],
+                    "label-caps": ["Geist"],
+                    "button": ["Geist"]
+            },
+            "fontSize": {
+                    "display-xl": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .image-gallery-container {
+            scroll-snap-type: x mandatory;
+        }
+        .image-gallery-item {
+            scroll-snap-align: start;
+        }
+        
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 500px;
+        }
+        .accordion-item.active .chevron-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-20 max-w-container-max mx-auto bg-surface-container-lowest dark:bg-surface-dim">
+<button class="text-primary hover:opacity-60 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-xl text-headline-md font-bold tracking-tighter text-primary dark:text-on-primary-fixed">NOVA</h1>
+<button class="text-primary hover:opacity-60 transition-opacity duration-300 flex items-center gap-1">
+<span class="font-button text-button">Search</span>
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</header>
+<main class="pt-20 pb-stack-xl">
+<!-- Image Gallery (Carousel) -->
+<section class="relative">
+<div class="image-gallery-container flex overflow-x-auto hide-scrollbar touch-pan-x">
+<div class="image-gallery-item min-w-full aspect-[3/4]">
+<img class="w-full h-full object-cover" data-alt="A high-end editorial fashion shot of a minimalist Signature Wool Overcoat in a deep charcoal grey. The model is standing in a brightly lit, high-ceilinged concrete gallery space with architectural shadows. The lighting is soft and diffused, highlighting the premium texture of the wool. The aesthetic is clean, sophisticated, and premium, aligned with a modern luxury fashion brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXJglERe2JTon3Y7Zfv0DuZUMLRD4viyqI6RiH24bzGO63zCGX7DJ0T7rjNpXJPEqhGSRDgMRIu8ME7-FjCigYq5GtJetycpn_fqMv0kEF3DE5OdOLMfXiP4EdCtLLImV57DjbOzx7ASPQ47cIgoOXnxAT6u4Vk_yN8kzVsSMo0-uVnIYqF0Be7UhPYme2LT6wIT2rFeyEC7dPRk4Hil5GiEqBxZFoN3-OdonNWuAOu79Cd07K4Zod"/>
+</div>
+<div class="image-gallery-item min-w-full aspect-[3/4]">
+<img class="w-full h-full object-cover" data-alt="Close-up detail of a high-quality wool overcoat's collar and shoulder construction. The fabric weave is visible, showcasing luxury craftsmanship. Set against a minimalist light grey background with professional studio lighting. The mood is calm and focused on material excellence, using a palette of monochromatic tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgrSBdkqZ7FL7uelxDOIRSJ2VOEIqoSjbjx5BH12ZLZtVRQH_k9XzvwQdLfqzrEgNdKPcKgEztf78MVV6tTyE880g_81SRVgxpmL4XdX4ei4D85rnyPtxtzNU6-PCYgj0cIHDxrLc2XP8JVIQJxG_7CqEkD1yx10RzDIZwMrhJE6i2iHdlV9TmthUbjA_NNGZmcq_92AMAdvi7Rwl3k62C4mvgpWHee8fVGImGzM6YibqHgWa23RRB"/>
+</div>
+<div class="image-gallery-item min-w-full aspect-[3/4]">
+<img class="w-full h-full object-cover" data-alt="The back view of a long, structured wool overcoat on a model walking away through a minimalist urban environment with clean lines. The lighting is natural but crisp, emphasizing the architectural silhouette of the garment. The color palette is restricted to blacks, whites, and greys to maintain a premium editorial feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD829V8eB4yt9wQZHX03U3blyLYQ4px06zmGE6TcJ5TUQp1KBS3ZDPifzyPe9zWWs6cfsoujNvuKXxKance79WoKGmX0_pbfaE482Uxe-GVpUmfDYCDDyFhtY0xVGt8S_Z2JpU1ik2CfJaG7LOsNxaCYsoYNNX6qyh_h86LK22S0w2TFJbgXG3HolGGNC1fwtltRarjM0ESDzkU30ChCAUwT7sKekhUv-VlLuEIC-uDscGJtQ5LD9Fm"/>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="absolute bottom-margin-mobile left-1/2 -translate-x-1/2 flex gap-2">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant"></div>
+</div>
+</section>
+<!-- Product Information -->
+<section class="px-margin-mobile pt-stack-md flex flex-col gap-base">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Outerwear</span>
+<div class="flex justify-between items-start">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary pr-stack-md">Signature Wool Overcoat</h2>
+<button class="mt-1">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-stack-sm mt-1">
+<span class="font-headline-md text-headline-md text-primary">$850</span>
+<span class="font-body-md text-body-md text-on-surface-variant line-through">$1,200</span>
+<span class="px-2 py-0.5 bg-secondary-container text-on-secondary-container font-label-caps text-[10px] rounded-full">LIMITED EDITION</span>
+</div>
+</section>
+<!-- Selection Controls -->
+<section class="px-margin-mobile mt-stack-lg flex flex-col gap-stack-md">
+<!-- Color Swatches -->
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-stack-sm">COLOR — CHARCOAL</span>
+<div class="flex gap-stack-sm">
+<button class="w-8 h-8 rounded-full bg-[#2B2B2B] ring-2 ring-offset-2 ring-primary"></button>
+<button class="w-8 h-8 rounded-full bg-[#E5E5E5] ring-0 ring-offset-2 ring-transparent"></button>
+<button class="w-8 h-8 rounded-full bg-[#1A1C1C] ring-0 ring-offset-2 ring-transparent"></button>
+</div>
+</div>
+<!-- Size Picker -->
+<div>
+<div class="flex justify-between items-center mb-stack-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant">SIZE</span>
+<button class="font-label-caps text-label-caps text-primary underline">Size Guide</button>
+</div>
+<div class="grid grid-cols-4 gap-base">
+<button class="h-12 flex items-center justify-center border border-outline-variant hover:border-primary font-button text-button">XS</button>
+<button class="h-12 flex items-center justify-center border border-primary bg-primary text-on-primary font-button text-button">S</button>
+<button class="h-12 flex items-center justify-center border border-outline-variant hover:border-primary font-button text-button">M</button>
+<button class="h-12 flex items-center justify-center border border-outline-variant hover:border-primary font-button text-button">L</button>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full h-14 bg-secondary-container text-on-primary font-button text-button rounded-xl flex items-center justify-center gap-stack-sm active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+                ADD TO BAG
+            </button>
+</section>
+<!-- Product Details Accordion -->
+<section class="mt-stack-xl border-t border-outline-variant">
+<div class="accordion-item border-b border-outline-variant" onclick="this.classList.toggle('active')">
+<button class="w-full flex justify-between items-center px-margin-mobile py-stack-md">
+<span class="font-label-caps text-label-caps text-primary">MATERIALS</span>
+<span class="material-symbols-outlined chevron-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content px-margin-mobile">
+<p class="pb-stack-md text-on-surface-variant font-body-md">Crafted from 100% Virgin Italian Wool. The lining is made from recycled cupro for a silk-like feel and sustainable impact. Every fiber is sourced through certified ethical farms.</p>
+</div>
+</div>
+<div class="accordion-item border-b border-outline-variant" onclick="this.classList.toggle('active')">
+<button class="w-full flex justify-between items-center px-margin-mobile py-stack-md">
+<span class="font-label-caps text-label-caps text-primary">FIT &amp; SIZING</span>
+<span class="material-symbols-outlined chevron-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content px-margin-mobile">
+<p class="pb-stack-md text-on-surface-variant font-body-md">Relaxed architectural fit designed to be layered. Models wears size S. Length: 115cm (based on size M).</p>
+</div>
+</div>
+<div class="accordion-item border-b border-outline-variant" onclick="this.classList.toggle('active')">
+<button class="w-full flex justify-between items-center px-margin-mobile py-stack-md">
+<span class="font-label-caps text-label-caps text-primary">SUSTAINABILITY</span>
+<span class="material-symbols-outlined chevron-icon transition-transform duration-300" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content px-margin-mobile">
+<p class="pb-stack-md text-on-surface-variant font-body-md">Part of our "Nova Cycle" initiative. Carbon-neutral manufacturing and plastic-free shipping. Guaranteed for 10 years of wear.</p>
+</div>
+</div>
+</section>
+<!-- Complete The Look -->
+<section class="mt-stack-xl">
+<h3 class="px-margin-mobile font-headline-md text-headline-md mb-stack-md">Complete the Look</h3>
+<div class="flex overflow-x-auto hide-scrollbar gap-gutter px-margin-mobile">
+<div class="min-w-[160px] flex flex-col gap-stack-sm">
+<div class="aspect-[3/4] bg-surface-container rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist pair of black leather Chelsea boots in a soft-lit, high-contrast studio setting. The lighting captures the smooth sheen of premium leather against a light-grey textured background. Modern luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqtTEW6XjgNU-OPZzaaaiAUh0sTryjqFRruIWfc-kSiC2boLtfbIdCPNkBl9oKtY-RTfbHJ7asYAtrkjxLggxyJHUB0fTyZ6Z-FCLuqXr-BVkDwwPA3M-FZIVCQ66-vl_NB9fwXq0gX-Vb2KOTDLqCOpMclJWkiR7o4WTA9uGZCzoEEE8w36ZA3LXvc28hBxTth4TbWbrezUrOYBHPpKhAAPWKF7ufAecojTIWIJ-_7zsiQrfzvA7T"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant">FOOTWEAR</span>
+<span class="font-button text-button text-primary truncate">Lunar Leather Boots</span>
+<span class="font-body-md text-body-md text-primary">$420</span>
+</div>
+</div>
+<div class="min-w-[160px] flex flex-col gap-stack-sm">
+<div class="aspect-[3/4] bg-surface-container rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A luxurious cashmere scarf in light beige draped elegantly over a minimalist pedestal. Soft, warm lighting emphasizes the delicate texture of the cashmere. Clean white space aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaFjnnEfnjZM4Z3WLIvtL_CjRCT_lylwPXfs73mu1C3-MePSgL0bZRPDag-4iq2HxqGDWpVcnqTJ08sF46L6P8nAXjjqc6OuPVOWddJcLtKA2YyYO52bSStFoU8NMNcHsvc-xP25q_mpHXI4qsbE64Zrwv0ksD5JvrVhQH7fpNbJ_fmM8ngSo5uF94HXY7yGKYdvMdIShzJTzNIi2V-GwycY6A3M68YKyCQtsiEsnyAyXyner4nT4f"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant">ACCESSORIES</span>
+<span class="font-button text-button text-primary truncate">Cashmere Scarf</span>
+<span class="font-body-md text-body-md text-primary">$180</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews -->
+<section class="mt-stack-xl px-margin-mobile">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h3 class="font-headline-md text-headline-md">Reviews</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" style="font-variation-settings: 'FILL' 0">star</span>
+<span class="font-label-caps text-label-caps ml-2">4.8 (124)</span>
+</div>
+</div>
+<button class="font-label-caps text-label-caps text-primary underline">Write a review</button>
+</div>
+<div class="space-y-stack-md">
+<div class="flex flex-col gap-base">
+<div class="flex justify-between">
+<span class="font-button text-button">Elena M.</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant">2 DAYS AGO</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"The weight of the wool is perfect. It feels incredibly substantial yet moves elegantly. Worth every penny."</p>
+</div>
+<div class="h-px bg-outline-variant w-1/4"></div>
+<div class="flex flex-col gap-base">
+<div class="flex justify-between">
+<span class="font-button text-button">Marcus T.</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant">1 WEEK AGO</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Sophisticated silhouette. It's rare to find an overcoat that looks this architectural without being stiff."</p>
+</div>
+</div>
+<button class="w-full mt-stack-lg border border-primary py-stack-md font-button text-button flex items-center justify-center gap-2">
+                VIEW ALL REVIEWS
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto bg-surface-container dark:bg-surface-variant">
+<div class="flex flex-col gap-stack-md">
+<h4 class="font-display-xl text-headline-md font-bold text-primary">NOVA</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Redefining modern luxury through sustainable, architectural design.</p>
+</div>
+<div class="flex flex-col gap-base mt-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Shipping &amp; Returns</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<div class="md:col-span-2 mt-stack-xl md:mt-0 flex flex-col justify-end">
+<p class="font-label-caps text-[10px] text-on-surface-variant">© 2024 NOVA EDITORIAL. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<!-- Interactive Layer for Micro-interactions -->
+<script>
+        // Simple parallax or touch interaction simulation
+        const gallery = document.querySelector('.image-gallery-container');
+        gallery.addEventListener('scroll', () => {
+            const index = Math.round(gallery.scrollLeft / gallery.clientWidth);
+            const indicators = document.querySelectorAll('.absolute.bottom-margin-mobile .rounded-full');
+            indicators.forEach((ind, i) => {
+                ind.classList.toggle('bg-primary', i === index);
+                ind.classList.toggle('bg-outline-variant', i !== index);
+            });
+        });
+
+        // Add a simple "Add to Bag" interaction
+        const btn = document.querySelector('button.bg-secondary-container');
+        btn.addEventListener('click', () => {
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="sync">sync</span> ADDING...';
+            btn.disabled = true;
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span> ADDED TO BAG';
+                btn.classList.replace('bg-secondary-container', 'bg-primary');
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.replace('bg-primary', 'bg-secondary-container');
+                    btn.disabled = false;
+                }, 2000);
+            }, 1000);
+        });
+    </script>
+</body></html>

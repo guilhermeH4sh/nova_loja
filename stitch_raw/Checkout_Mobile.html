@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | Checkout</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#faf9f9",
+                    "surface-container-highest": "#e3e2e2",
+                    "primary": "#000000",
+                    "on-surface-variant": "#444748",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#7a3000",
+                    "surface-container": "#eeeeed",
+                    "outline": "#747878",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1a1c1c",
+                    "tertiary": "#000000",
+                    "secondary-container": "#fe6b00",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "outline-variant": "#c4c7c7",
+                    "on-secondary-fixed": "#351000",
+                    "surface-dim": "#dadada",
+                    "surface-variant": "#e3e2e2",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "primary-fixed": "#e5e2e1",
+                    "secondary": "#a04100",
+                    "surface-container-low": "#f4f3f3",
+                    "inverse-surface": "#2f3131",
+                    "secondary-fixed": "#ffdbcc",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#c9c6c5",
+                    "inverse-on-surface": "#f1f0f0",
+                    "background": "#faf9f9",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#1c1b1b",
+                    "surface-bright": "#faf9f9",
+                    "secondary-fixed-dim": "#ffb693",
+                    "surface-container-high": "#e8e8e8",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "on-tertiary-container": "#838484",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#572000",
+                    "on-primary-container": "#858383",
+                    "tertiary-fixed": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "base": "4px",
+                    "stack-lg": "48px",
+                    "margin-mobile": "20px",
+                    "stack-md": "24px",
+                    "stack-xl": "80px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "12px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Geist"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Geist"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Geist"],
+                    "headline-lg": ["Geist"],
+                    "label-caps": ["Geist"],
+                    "button": ["Geist"]
+            },
+            "fontSize": {
+                    "display-xl": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #faf9f9; color: #1a1c1c; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .stepper-line { position: absolute; top: 12px; left: 0; right: 0; height: 1px; background-color: #e3e2e2; z-index: 0; }
+        .active-step { background-color: #000000; color: #ffffff; }
+        .inactive-step { background-color: #ffffff; color: #747878; border: 1px solid #e3e2e2; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface overflow-x-hidden">
+<!-- Header (TopAppBar) -->
+<!-- Suppression: TopAppBar is hidden for focused transactional flow as per Shell Visibility Rules, but since user asked for a "NOVA Checkout" combined view, we include a simplified high-end header for branding and trust. -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest px-margin-mobile h-20 flex justify-between items-center border-none">
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-60 transition-opacity" onclick="history.back()">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<span class="font-display-xl text-headline-md font-bold tracking-tighter text-primary">NOVA</span>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="mt-20 px-margin-mobile pb-stack-xl max-w-lg mx-auto">
+<!-- Section: Stepper -->
+<div class="relative py-stack-md mb-stack-md flex justify-between items-center">
+<div class="stepper-line"></div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold active-step">1</div>
+<span class="font-label-caps text-[10px] text-primary">SHIPPING</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold inactive-step">2</div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">PAYMENT</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold inactive-step">3</div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">REVIEW</span>
+</div>
+</div>
+<!-- Section: Shopping Bag (Summary Toggle) -->
+<div class="mb-stack-lg">
+<button class="w-full flex justify-between items-center py-4 border-b border-surface-container-highest" id="bag-toggle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">shopping_bag</span>
+<span class="font-label-caps text-label-caps text-primary">SHOW BAG (2)</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary">$1,240.00</span>
+</button>
+<div class="hidden mt-stack-sm space-y-gutter transition-all duration-500" id="bag-content">
+<!-- Item 1 -->
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A minimalist product shot of a high-end black architectural jacket on a soft gray background. The lighting is crisp and editorial, highlighting the texture of the technical fabric. Premium fashion photography style for a luxury brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEK77WPY7qy3L_XPI2RrTmco2TNAdOAKqIiazRmGNRqdo7S5RYha6DFQvU4uhLPdnDG59XkT5-He9ltUScaCr08WoKhXdsdlPSVsFp0ugV-AnS7PN-upANYdDms_U_SMAqMT6lzSYXEU7bjSkFBHUil6ZCPODj95h8W1hwBIECfKA5xEqckFQldwh8vSQXnHqhFeIop2mHdxFs7EqtUPvZmUZvzIAEo_EFM5iiKCA4S5TnfgZj8MhF"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-label-caps text-label-caps text-primary">STRATOS TECH JACKET</h3>
+<p class="font-body-md text-[14px] text-on-surface-variant">Size: M | Black</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-primary">$890.00</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant">QTY: 1</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up of luxury white leather sneakers with a clean, sculptural silhouette. The background is a stark, high-key white studio setting with soft ambient shadows. The mood is sophisticated and minimal, focusing on the quality of materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0M9E5edMszLXJR0PFciEgVblbFyv5IdwGrXzbRY6SwhvQ3BUfoV7sGQY5qgvZoQxA2nzwM8D7EA9e-C95AJ0Vz1Q7RSOM2utPkapQWM_IjQ2NyWYKRwCn_ZhhTHqU6cY1Apb4Wr-hUmvYjKQbuv3uydeKWmbvHWF_VJxVyZ2hF1YtJj3fPkPGop50JhvF8oJAiNoGrWAV29lgYlHHSnJHgmQX0oFVLz5HANQQKRstwprgdhf8ljC3"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-label-caps text-label-caps text-primary">LINEAR LOW-TOP</h3>
+<p class="font-body-md text-[14px] text-on-surface-variant">Size: 42 | Optic White</p>
+</div>
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-primary">$350.00</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant">QTY: 1</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Shipping Form -->
+<section class="space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">SHIPPING INFORMATION</h2>
+<div class="grid grid-cols-2 gap-gutter">
+<div class="col-span-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">FIRST NAME</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="John" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">LAST NAME</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">ADDRESS</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="123 Minimalism St." type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div class="col-span-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">CITY</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="New York" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">POSTAL CODE</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="10001" type="text"/>
+</div>
+</div>
+</section>
+<!-- Section: Payment Mockup -->
+<section class="mt-stack-lg space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">PAYMENT METHOD</h2>
+<div class="p-4 bg-primary text-white rounded-xl shadow-2xl relative overflow-hidden h-48 flex flex-col justify-between">
+
+<div class="relative z-10 flex justify-between items-start">
+<span class="font-label-caps tracking-widest">CREDIT CARD</span>
+<span class="material-symbols-outlined">contactless</span>
+</div>
+<div class="relative z-10">
+<p class="font-display-xl text-headline-md tracking-widest mb-1">•••• •••• •••• 4242</p>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label-caps text-[10px] opacity-60">CARD HOLDER</p>
+<p class="font-label-caps">JOHN DOE</p>
+</div>
+<div class="text-right">
+<p class="font-label-caps text-[10px] opacity-60">EXPIRES</p>
+<p class="font-label-caps">12/26</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">CVV</label>
+<input class="w-32 bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="•••" type="password"/>
+</div>
+</section>
+<!-- Order Summary -->
+<section class="mt-stack-lg pt-stack-md border-t border-surface-container-highest">
+<div class="space-y-3">
+<div class="flex justify-between font-body-md text-on-surface-variant">
+<span>Subtotal</span>
+<span>$1,240.00</span>
+</div>
+<div class="flex justify-between font-body-md text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-secondary font-medium">Free</span>
+</div>
+<div class="flex justify-between font-body-md text-on-surface-variant">
+<span>Estimated Tax</span>
+<span>$102.30</span>
+</div>
+<div class="flex justify-between font-headline-md text-headline-md text-primary pt-3 border-t border-surface-container">
+<span>TOTAL</span>
+<span>$1,342.30</span>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<div class="mt-stack-lg">
+<button class="w-full bg-primary text-on-primary py-5 rounded-xl font-button text-button uppercase tracking-widest flex items-center justify-center gap-3 hover:opacity-90 active:scale-95 transition-all duration-200">
+                PLACE ORDER
+                <span class="material-symbols-outlined text-[20px]">lock</span>
+</button>
+<p class="text-center mt-4 font-label-caps text-[10px] text-on-surface-variant opacity-60">SECURE ENCRYPTED TRANSACTION</p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container py-stack-lg px-margin-mobile">
+<div class="max-w-lg mx-auto flex flex-col items-center space-y-6">
+<span class="font-display-xl text-headline-md font-bold text-primary">NOVA</span>
+<div class="flex flex-wrap justify-center gap-stack-sm">
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<p class="font-label-caps text-[8px] text-on-surface-variant opacity-60 text-center uppercase">© 2024 NOVA EDITORIAL. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<script>
+        const toggle = document.getElementById('bag-toggle');
+        const content = document.getElementById('bag-content');
+        let isOpen = false;
+
+        toggle.addEventListener('click', () => {
+            isOpen = !isOpen;
+            if (isOpen) {
+                content.classList.remove('hidden');
+                toggle.querySelector('.material-symbols-outlined').textContent = 'keyboard_arrow_up';
+            } else {
+                content.classList.add('hidden');
+                toggle.querySelector('.material-symbols-outlined').textContent = 'shopping_bag';
+            }
+        });
+
+        // Simple form interaction
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('scale-[1.02]');
+                input.parentElement.style.transition = 'transform 0.3s ease';
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.classList.remove('scale-[1.02]');
+            });
+        });
+    </script>
+</body></html>

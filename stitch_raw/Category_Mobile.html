@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NOVA | The New Arrivals</title>
+<!-- Google Fonts: Geist & Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .wishlist-active {
+            font-variation-settings: 'FILL' 1 !important;
+            color: #FF6B00 !important;
+        }
+        /* Custom scrollbar for drawer */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#faf9f9",
+                        "surface-container-highest": "#e3e2e2",
+                        "primary": "#000000",
+                        "on-surface-variant": "#444748",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary-fixed-variant": "#7a3000",
+                        "surface-container": "#eeeeed",
+                        "outline": "#747878",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-background": "#1a1c1c",
+                        "tertiary": "#000000",
+                        "secondary-container": "#fe6b00",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "outline-variant": "#c4c7c7",
+                        "on-secondary-fixed": "#351000",
+                        "surface-dim": "#dadada",
+                        "surface-variant": "#e3e2e2",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "primary-fixed": "#e5e2e1",
+                        "secondary": "#a04100",
+                        "surface-container-low": "#f4f3f3",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed": "#ffdbcc",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#c9c6c5",
+                        "inverse-on-surface": "#f1f0f0",
+                        "background": "#faf9f9",
+                        "on-surface": "#1a1c1c",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#1c1b1b",
+                        "surface-bright": "#faf9f9",
+                        "secondary-fixed-dim": "#ffb693",
+                        "surface-container-high": "#e8e8e8",
+                        "tertiary-container": "#1a1c1c",
+                        "surface-tint": "#5f5e5e",
+                        "on-tertiary-container": "#838484",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#572000",
+                        "on-primary-container": "#858383",
+                        "tertiary-fixed": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "base": "4px",
+                        "stack-lg": "48px",
+                        "margin-mobile": "20px",
+                        "stack-md": "24px",
+                        "stack-xl": "80px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "12px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "label-caps": ["Geist"],
+                        "button": ["Geist"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["80px", { "lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "button": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-20 bg-surface-container-lowest dark:bg-surface-dim">
+<div class="flex items-center gap-4">
+<button class="text-primary hover:opacity-60 transition-opacity duration-300" id="menu-trigger">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="font-display-xl text-headline-md font-bold tracking-tighter text-primary">NOVA</h1>
+</div>
+<div class="flex items-center">
+<button class="text-primary hover:opacity-60 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<!-- Side Navigation Drawer (Menu) -->
+<div class="fixed inset-0 z-[60] pointer-events-none" id="drawer">
+<div class="absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-500 pointer-events-none" id="drawer-overlay"></div>
+<div class="fixed right-0 h-full w-[80%] max-w-[400px] bg-surface-container-lowest shadow-2xl translate-x-full transition-transform duration-500 ease-in-out pointer-events-auto flex flex-col p-stack-md" id="drawer-content">
+<div class="flex justify-between items-center mb-stack-lg">
+<span class="font-display-xl text-headline-md font-bold text-primary">NOVA</span>
+<button class="text-primary" id="drawer-close">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6">
+<a class="flex items-center gap-4 text-primary font-bold font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span> NEW IN
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium font-label-caps text-label-caps hover:opacity-60 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="category">category</span> COLLECTIONS
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium font-label-caps text-label-caps hover:opacity-60 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span> JOURNAL
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium font-label-caps text-label-caps hover:opacity-60 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="eco">eco</span> SUSTAINABILITY
+                </a>
+</nav>
+</div>
+</div>
+<main class="pt-20 pb-stack-xl">
+<!-- Hero Header -->
+<section class="px-margin-mobile pt-stack-md pb-stack-sm">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">The New Arrivals</h2>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2">124 ITEMS</p>
+</section>
+<!-- Sticky Filter Bar -->
+<nav class="sticky top-20 z-40 bg-surface/95 backdrop-blur-sm px-margin-mobile py-4 flex items-center justify-between border-y border-surface-container-highest">
+<button class="flex items-center gap-2 font-label-caps text-label-caps font-bold" id="filter-trigger">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+                FILTER
+            </button>
+<div class="h-4 w-[1px] bg-surface-container-highest"></div>
+<button class="flex items-center gap-2 font-label-caps text-label-caps font-bold">
+                SORT
+                <span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+</nav>
+<!-- Product Grid -->
+<section class="px-margin-mobile mt-stack-md">
+<div class="grid grid-cols-2 gap-x-4 gap-y-10">
+<!-- Product Card 1 -->
+<div class="group relative flex flex-col">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional editorial studio shot of a minimalist architectural wool coat in charcoal gray. The lighting is crisp and cool, casting soft ambient shadows against a pure white background. The aesthetic is ultra-modern and high-end fashion, emphasizing clean lines and premium texture. The image is bright and airy with deep black contrasts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAczfUIMxR5viSPH3Uh-iKr9CT894lSJC4FAD7PSDzo9Wwwl5CN3CT4_e2crfoW1nZGHN0WN90nOUwRG7e7ga7ZQvG6CrBWKeHOtSEIl4F2cdS1xapw7y1aXHviZeF6iaJ5sqJJJi9H8PgyHosVj4kuTNdnI4lI60SH4pTv8p3X8yPeaqbTURWLAJ7RywgLlbTkIJlLj8tYHAJZwgzOZ9KHfZBTpO5wd43cuK3c5yWtEqkYqLJCY5gO"/>
+<button class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur rounded-full wishlist-btn shadow-sm">
+<span class="material-symbols-outlined text-[20px] transition-colors" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 px-2 py-1 bg-primary text-white font-label-caps text-[10px] tracking-widest rounded-sm">NEW IN</div>
+</div>
+<div class="mt-4 flex flex-col gap-1">
+<h3 class="font-body-md text-on-surface font-medium">Strata Wool Overcoat</h3>
+<p class="font-body-md text-on-surface-variant">€420.00</p>
+<p class="font-label-caps text-[10px] text-outline mt-1 uppercase tracking-widest">3 Colors</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative flex flex-col">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek editorial close-up of a high-tech obsidian black silk blouse with subtle metallic sheen. Set in a minimalist concrete gallery space with dramatic side-lighting that highlights the premium fabric folds. The overall mood is sophisticated and avant-garde, adhering to a monochromatic luxury brand identity with intense clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBekyosdAmEjTbPl3NORxnb6ri55RTtY52TlOreyyVD9_psZlntnOCq8Cja94DA0rc4oxbgU4uG2vD_2SlY2GawnbsPhyuZpywTP6hohNJ70oKMOVOBzQ1Th49lvFscVsjtdOkuu8kBIukP2r5HPVQC1jnaTvl-yzFiV-sI5a5lCf6BysECEMwYEkhcFDiALs-Z59OSzuHmveVmzPtpquM1wG08n7eukzI6t2DsYA-3uXOl1HBxXIVY"/>
+<button class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur rounded-full wishlist-btn shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="mt-4 flex flex-col gap-1">
+<h3 class="font-body-md text-on-surface font-medium">Linear Silk Blouse</h3>
+<p class="font-body-md text-on-surface-variant">€185.00</p>
+<p class="font-label-caps text-[10px] text-outline mt-1 uppercase tracking-widest">1 Color</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative flex flex-col">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist fashion photography of tailored wide-leg trousers in an off-white cream color. The trousers are displayed in a bright, sun-drenched loft with warm architectural shadows. The style is premium editorial, clean, and spacious, emphasizing a high-quality lifestyle aesthetic with a palette of soft whites and deep neutrals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB54Z10nUbrMPLyNY5VrTJj-wJ7J7E3gvEtc8kVw1gTrUAq-7nSFWdvW8TNvfe8mg-yDp3LjA9qfOylUlH21VsuOpMKC21vfi7Q4IpOWc2lS7p17_Mc210cyUmlfAiJxfF1izDQI2aoo2jvatQ9NO8Jhckyv1lURHlopCtdyqmxwVVADkrfFaSp9FKuvf3egYfSHlSCmETXuf5zNQyvBRvkRZDechO_oT5yTTU2giKjIaZ0gupRZ5Y6"/>
+<button class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur rounded-full wishlist-btn shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="mt-4 flex flex-col gap-1">
+<h3 class="font-body-md text-on-surface font-medium">Canvas Tailored Pant</h3>
+<p class="font-body-md text-on-surface-variant">€240.00</p>
+<p class="font-label-caps text-[10px] text-outline mt-1 uppercase tracking-widest">2 Colors</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group relative flex flex-col">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dramatic high-fashion editorial image featuring a structured black leather handbag with silver hardware. The product sits on a reflective glass surface against a dark, moody background with a single spotlight. The lighting is sophisticated, creating sharp highlights and deep, clean shadows, consistent with luxury tech-brand aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd1BQVmINu_OSDABiUVS5gzvNQm7ud2pEythLBScBWYLS--eJorIgnPkjKOPX-fI5zsWycmI1ACafRSYiYg4dgx1dTZM-CL0ufPfEpLu5I0y4eaPZhkztT6L-j0Mp0S45RrJYeUJ6kEw1mLdCp_jTVOJOCDXIUldizHps52WT9JjM0HO4oqNYSuy_w6k7DCs8MI2lCSj3X8v3fpZchDmiG5KCjg6e0kdbalo4USYDEwIYgYJzvrq7C"/>
+<button class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur rounded-full wishlist-btn shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 px-2 py-1 bg-secondary-container text-on-secondary-fixed font-label-caps text-[10px] tracking-widest rounded-sm">LIMITED</div>
+</div>
+<div class="mt-4 flex flex-col gap-1">
+<h3 class="font-body-md text-on-surface font-medium">Apex Leather Tote</h3>
+<p class="font-body-md text-on-surface-variant">€590.00</p>
+<p class="font-label-caps text-[10px] text-outline mt-1 uppercase tracking-widest">1 Color</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group relative flex flex-col">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An editorial shot of a finely knit merino wool sweater in soft oatmeal beige. The texture is hyper-visible under soft, diffused window lighting in a minimalist Scandinavian interior. The composition is clean and focused, reflecting a premium, calm authority and a commitment to high-quality curation and sustainable materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTcnbc1dzYpYVhxt3gwO9G4ivI4rlGpuUiweNdlOESII70phCffZ-Rrn4OeZuK20cuPXvOuu8IVpxFAcc6VfZsHPAIqnoz1hHWFIAffQluDLybFiXaR9IBJK8u4SpnH0bhiDyLvXImNmxTD_PD0VPa5ZNwj54QHQd3n6zYHlf21a15nPJukPz9vKvDTAKM58YRM67DnhpCfosHBGsLSl1iUZz6kySDWoQbf8XkKtc0gBFnIkQU0vpo"/>
+<button class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur rounded-full wishlist-btn shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="mt-4 flex flex-col gap-1">
+<h3 class="font-body-md text-on-surface font-medium">Essential Knit Crew</h3>
+<p class="font-body-md text-on-surface-variant">€130.00</p>
+<p class="font-label-caps text-[10px] text-outline mt-1 uppercase tracking-widest">5 Colors</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group relative flex flex-col">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-contrast fashion editorial showing a sleek, architectural midi dress in deep navy blue. The model is silhouetted against a bright, minimalist window with sharp lines. The lighting emphasizes the garment's structure and the premium weight of the fabric. The overall style is architectural, minimalist, and effortlessly sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB7c-69hvBCDxK2IN6ywCNficYRBtgi1pYrq3yCkcwh0kHBjClEtqfzGZ9YLckmeDAPWMoypciMiMdc393MEqqTMbDwaByKobEmJehEQGm1BVI4ncEqipbe8DwS14PBp9ZOD1a9qdLn29dkgjuCrAZnYHrudEIU5T-0pia9t43zptnpO2JJOJYfBkmeD-T_ZgLwNSdWrSp1Af-pHylE89lzwu5qTOAG1YtLOA3isc9cIMcP0Yjelf3"/>
+<button class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur rounded-full wishlist-btn shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="mt-4 flex flex-col gap-1">
+<h3 class="font-body-md text-on-surface font-medium">Sculpted Midi Dress</h3>
+<p class="font-body-md text-on-surface-variant">€310.00</p>
+<p class="font-label-caps text-[10px] text-outline mt-1 uppercase tracking-widest">2 Colors</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pagination Section -->
+<section class="mt-stack-xl px-margin-mobile flex flex-col items-center gap-6">
+<div class="w-full max-w-xs space-y-2">
+<div class="flex justify-between font-label-caps text-[10px] text-on-surface-variant tracking-widest">
+<span>VIEWING 24 OF 124</span>
+</div>
+<div class="h-[1px] w-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary w-[20%] transition-all duration-500"></div>
+</div>
+</div>
+<button class="px-10 py-4 bg-primary text-white font-button text-button rounded-xl hover:opacity-90 active:scale-95 transition-all">
+                LOAD MORE
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-mobile bg-surface-container">
+<div class="flex flex-col gap-12">
+<div>
+<h4 class="font-display-xl text-headline-md font-bold text-primary mb-6">NOVA</h4>
+<div class="flex flex-col gap-4">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant">
+<p class="font-label-caps text-[10px] text-outline-variant">© 2024 NOVA EDITORIAL. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</footer>
+<!-- Filter Overlay (Drawer) -->
+<div class="fixed inset-0 z-[70] pointer-events-none" id="filter-overlay">
+<div class="absolute inset-0 bg-black/30 opacity-0 transition-opacity duration-500 pointer-events-none" id="filter-bg"></div>
+<div class="fixed bottom-0 left-0 w-full h-[85%] bg-surface-container-lowest rounded-t-[32px] translate-y-full transition-transform duration-500 ease-in-out pointer-events-auto flex flex-col" id="filter-content">
+<div class="w-12 h-1 bg-surface-container-highest rounded-full mx-auto mt-4 mb-2"></div>
+<div class="px-margin-mobile py-6 flex justify-between items-center border-b border-surface-container">
+<h3 class="font-headline-md text-headline-md">Filters</h3>
+<button class="font-label-caps text-label-caps text-primary underline" id="filter-close">CLEAR ALL</button>
+</div>
+<div class="flex-1 overflow-y-auto no-scrollbar px-margin-mobile py-8 space-y-10">
+<!-- Size Filter -->
+<div class="space-y-4">
+<h4 class="font-label-caps text-label-caps text-on-surface font-bold">SIZE</h4>
+<div class="flex flex-wrap gap-2">
+<button class="w-12 h-12 border border-surface-container-highest flex items-center justify-center font-label-caps hover:border-primary transition-colors">XS</button>
+<button class="w-12 h-12 border border-primary bg-primary text-white flex items-center justify-center font-label-caps">S</button>
+<button class="w-12 h-12 border border-surface-container-highest flex items-center justify-center font-label-caps hover:border-primary transition-colors">M</button>
+<button class="w-12 h-12 border border-surface-container-highest flex items-center justify-center font-label-caps hover:border-primary transition-colors">L</button>
+<button class="w-12 h-12 border border-surface-container-highest flex items-center justify-center font-label-caps hover:border-primary transition-colors">XL</button>
+</div>
+</div>
+<!-- Color Filter -->
+<div class="space-y-4">
+<h4 class="font-label-caps text-label-caps text-on-surface font-bold">COLOR</h4>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center gap-3 p-3 border border-surface-container-highest hover:border-primary transition-colors">
+<span class="w-4 h-4 rounded-full bg-black"></span>
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Obsidian</span>
+</button>
+<button class="flex items-center gap-3 p-3 border border-surface-container-highest hover:border-primary transition-colors">
+<span class="w-4 h-4 rounded-full bg-[#f5f5dc] border border-outline-variant"></span>
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Bone</span>
+</button>
+<button class="flex items-center gap-3 p-3 border border-primary bg-surface-container-low transition-colors">
+<span class="w-4 h-4 rounded-full bg-[#36454f]"></span>
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Charcoal</span>
+</button>
+<button class="flex items-center gap-3 p-3 border border-surface-container-highest hover:border-primary transition-colors">
+<span class="w-4 h-4 rounded-full bg-[#a04100]"></span>
+<span class="font-label-caps text-[10px] tracking-widest uppercase">Rust</span>
+</button>
+</div>
+</div>
+<!-- Category Filter -->
+<div class="space-y-4">
+<h4 class="font-label-caps text-label-caps text-on-surface font-bold">CATEGORY</h4>
+<div class="flex flex-col gap-4">
+<label class="flex items-center justify-between group">
+<span class="font-body-md text-on-surface-variant group-hover:text-primary transition-colors">Outerwear</span>
+<input class="rounded-none border-outline-variant text-primary focus:ring-0" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between group">
+<span class="font-body-md text-on-surface-variant group-hover:text-primary transition-colors">Knitwear</span>
+<input checked="" class="rounded-none border-outline-variant text-primary focus:ring-0" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between group">
+<span class="font-body-md text-on-surface-variant group-hover:text-primary transition-colors">Tops</span>
+<input class="rounded-none border-outline-variant text-primary focus:ring-0" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile py-6 border-t border-surface-container-highest bg-surface-container-lowest">
+<button class="w-full py-4 bg-primary text-white font-button text-button rounded-xl" id="apply-filters">APPLY FILTERS</button>
+</div>
+</div>
+</div>
+<script>
+        // Menu Drawer Logic
+        const menuTrigger = document.getElementById('menu-trigger');
+        const drawer = document.getElementById('drawer');
+        const drawerContent = document.getElementById('drawer-content');
+        const drawerOverlay = document.getElementById('drawer-overlay');
+        const drawerClose = document.getElementById('drawer-close');
+
+        const openDrawer = () => {
+            drawer.classList.remove('pointer-events-none');
+            drawerOverlay.classList.replace('opacity-0', 'opacity-100');
+            drawerOverlay.classList.add('pointer-events-auto');
+            drawerContent.classList.replace('translate-x-full', 'translate-x-0');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const closeDrawer = () => {
+            drawer.classList.add('pointer-events-none');
+            drawerOverlay.classList.replace('opacity-100', 'opacity-0');
+            drawerOverlay.classList.remove('pointer-events-auto');
+            drawerContent.classList.replace('translate-x-0', 'translate-x-full');
+            document.body.style.overflow = '';
+        };
+
+        menuTrigger.addEventListener('click', openDrawer);
+        drawerClose.addEventListener('click', closeDrawer);
+        drawerOverlay.addEventListener('click', closeDrawer);
+
+        // Filter Drawer Logic
+        const filterTrigger = document.getElementById('filter-trigger');
+        const filterOverlay = document.getElementById('filter-overlay');
+        const filterBg = document.getElementById('filter-bg');
+        const filterContent = document.getElementById('filter-content');
+        const filterClose = document.getElementById('filter-close');
+        const applyFilters = document.getElementById('apply-filters');
+
+        const openFilter = () => {
+            filterOverlay.classList.remove('pointer-events-none');
+            filterBg.classList.replace('opacity-0', 'opacity-100');
+            filterBg.classList.add('pointer-events-auto');
+            filterContent.classList.replace('translate-y-full', 'translate-y-0');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const closeFilter = () => {
+            filterOverlay.classList.add('pointer-events-none');
+            filterBg.classList.replace('opacity-100', 'opacity-0');
+            filterBg.classList.remove('pointer-events-auto');
+            filterContent.classList.replace('translate-y-0', 'translate-y-full');
+            document.body.style.overflow = '';
+        };
+
+        filterTrigger.addEventListener('click', openFilter);
+        filterBg.addEventListener('click', closeFilter);
+        filterClose.addEventListener('click', closeFilter);
+        applyFilters.addEventListener('click', closeFilter);
+
+        // Wishlist Interaction
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const icon = btn.querySelector('.material-symbols-outlined');
+                icon.classList.toggle('wishlist-active');
+                // Micro-interaction
+                btn.style.transform = 'scale(0.9)';
+                setTimeout(() => btn.style.transform = 'scale(1)', 100);
+            });
+        });
+    </script>
+</body></html>
